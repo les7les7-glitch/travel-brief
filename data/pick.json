@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-11-29-phuket",
+  "date": "2026-11-29",
+  "dateLabel": "11월 29일",
+  "place": "푸껫, 태국",
+  "headline": "건기 시작한 안다만해, 카말라 비치 리조트",
+  "why": "푸껫은 12월부터 3월까지가 건기로 1~2월엔 비 오는 날이 한 달에 3~4일뿐이고 바다 수온도 28도 안팎이에요. 대시보드의 IHG 사이버 세일(12월 3일 예약 마감, 4월 30일 숙박까지)도 이 리조트에 쓸 수 있어요.",
+  "stay": "인터컨티넨탈 푸껫 리조트: 카말라 비치에 바로 붙은 221실 리조트로, 하비타 아키텍츠가 설계한 새하얀 사원 같은 ‘사완 파빌리온’과 야외 수영장 5개, 언덕 쪽 객실동과 해변을 잇는 지하 아트 터널이 볼거리예요.",
+  "getThere": "인천–푸껫은 아시아나 OZ747 등 직항으로 약 6시간 30분 걸리고, 밤 출발 귀국편이라 마지막 날도 리조트에서 하루를 다 쓸 수 있어요.",
+  "bestTime": "12월~3월",
+  "source": "Tatler Asia",
+  "url": "https://www.tatlerasia.com/places/intercontinental-phuket-resort",
+  "photo": "https://images.unsplash.com/photo-1754295560016-450d6a38f2fd",
+  "photoCredit": "Max Bvp · Unsplash",
+  "photoPage": "https://unsplash.com/photos/a-beautiful-beach-meets-a-green-lush-landscape-fShPggUL3LQ"
+ },
+ {
   "id": "2026-11-28-hong-kong",
   "date": "2026-11-28",
   "dateLabel": "11월 28일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1651679486141-4c8b1cce94b7",
   "photoCredit": "Darren Lin · Unsplash",
   "photoPage": "https://unsplash.com/photos/kiyomizu-dera-with-a-tower-and-trees-around-it-CErMEsaBCp8"
- },
- {
-  "id": "2026-10-30-goldcoast",
-  "date": "2026-10-30",
-  "dateLabel": "10월 30일",
-  "place": "골드코스트, 호주",
-  "headline": "한여름 해변 앞 랭엄, 골드코스트로",
-  "why": "12~2월은 남반구 한여름이라 해변과 서핑이 가장 좋고, 해마다 1월엔 매직 밀리언스 경마 축제, 2월엔 벌리 헤즈 서핑 대회가 열려요.",
-  "stay": "더 랭엄 골드코스트: 2022년 문을 연 339실 리조트로 주얼 타워 세 동 중 가장 높은 건물에 있어요. 랭엄의 첫 비치프런트 리조트로 해변에 바로 닿고, 스윔업 바를 갖춘 모래 라군 인피니티 풀과 추안 스파가 있어요.",
-  "getThere": "인천–브리즈번 대한항공·젯스타 직항으로 약 9시간 40분 걸리고, 공항에서 호텔까지 차로 약 1시간이에요.",
-  "bestTime": "12월~2월",
-  "source": "Executive Traveller",
-  "url": "https://www.executivetraveller.com/review-the-langham-gold-coast-hotel",
-  "photo": "https://images.unsplash.com/photo-1607309843659-f4ad95cf3277",
-  "photoCredit": "City of Gold Coast · Unsplash",
-  "photoPage": "https://unsplash.com/photos/aerial-view-of-city-buildings-near-sea-during-daytime-O3ji6Tv0PtY"
  }
 ]
