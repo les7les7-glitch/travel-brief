@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-11-30-colombo",
+  "date": "2026-11-30",
+  "dateLabel": "11월 30일",
+  "place": "콜롬보, 스리랑카",
+  "headline": "건기 맞은 콜롬보, 하늘 위 인피니티 풀",
+  "why": "스리랑카 서해안은 10~4월이 건기이고, 콜롬보는 12~2월이 맑고 건조한 겨울 여행 철이에요.",
+  "stay": "ITC 라트나디파: 2024년 4월 골페이스에 문을 연 352실 호텔로, 겐슬러가 설계한 33층 타워와 옆 레지던스를 지상 약 100m에서 잇는 55m 스카이브리지에 50m 인피니티 풀 두 개와 아하사 바가 있어요.",
+  "getThere": "인천–콜롬보는 스리랑카항공 직항이 주 2회 다니고 약 8시간 40분 걸려요.",
+  "bestTime": "12월~2월",
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/ITC_Ratnadipa",
+  "photo": "https://images.unsplash.com/photo-1546656495-fc838de15e5c",
+  "photoCredit": "Christoph Theisinger · Unsplash",
+  "photoPage": "https://unsplash.com/photos/aerial-view-of-city-buildings-9PPYa3LK6II"
+ },
+ {
   "id": "2026-11-29-phuket",
   "date": "2026-11-29",
   "dateLabel": "11월 29일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1753380226922-06a65b17ddf2",
   "photoCredit": "Dat · Unsplash",
   "photoPage": "https://unsplash.com/photos/red-bridge-over-a-lake-with-lush-trees-TXk5ne-Iv54"
- },
- {
-  "id": "2026-10-31-kyoto",
-  "date": "2026-10-31",
-  "dateLabel": "10월 31일",
-  "place": "교토, 일본",
-  "headline": "단풍 절정 앞둔 교토, 식스 센스로",
-  "why": "일본기상협회 예보로 교토 단풍은 노란 잎이 11월 27일, 붉은 잎이 12월 11일쯤 절정이라 11월 하순부터 12월 초가 가장 좋아요.",
-  "stay": "식스 센스 교토: 2024년 4월 문을 연 브랜드의 일본 첫 호텔로 81실이에요. 히가시야마 도요쿠니 신사 정원을 바라보는 객실과 히노키 향 온천식 욕탕을 갖춘 스파, 노을 명소인 루프톱 바 나인 테일즈가 있어요.",
-  "getThere": "인천–간사이 직항으로 약 2시간, 공항에서 특급 하루카로 교토역까지 약 75분 걸려요.",
-  "bestTime": "11월 하순~12월 초",
-  "source": "nippon.com",
-  "url": "https://www.nippon.com/en/japan-data/h02888/",
-  "photo": "https://images.unsplash.com/photo-1651679486141-4c8b1cce94b7",
-  "photoCredit": "Darren Lin · Unsplash",
-  "photoPage": "https://unsplash.com/photos/kiyomizu-dera-with-a-tower-and-trees-around-it-CErMEsaBCp8"
  }
 ]

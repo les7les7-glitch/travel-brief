@@ -1203,11 +1203,11 @@
   "category": "파인다이닝",
   "price": 4,
   "priceText": "",
-  "tip": "월·화요일 휴무이고, 수~일 12:00~14:00, 18:00~22:00에 영업해요.",
+  "tip": "월·화요일 휴무이고, 수~일 점심 12:00~13:30, 저녁 18:00~20:30에 영업해요.",
   "walk": "",
   "source": "MICHELIN Guide",
   "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/cote-by-mauro-colagreco",
-  "asOf": "2026-10-18"
+  "asOf": "2026-11-30"
  },
  {
   "id": "bangkok-eat-2",
@@ -1229,7 +1229,7 @@
   "walk": "",
   "source": "MICHELIN Guide",
   "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/le-normandie",
-  "asOf": "2026-10-18"
+  "asOf": "2026-11-30"
  },
  {
   "id": "bangkok-eat-3",
@@ -1251,7 +1251,7 @@
   "walk": "",
   "source": "MICHELIN Guide",
   "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/potong",
-  "asOf": "2026-10-18"
+  "asOf": "2026-11-30"
  },
  {
   "id": "bangkok-eat-4",
@@ -1273,7 +1273,7 @@
   "walk": "",
   "source": "MICHELIN Guide",
   "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/nusara-1192382",
-  "asOf": "2026-10-18"
+  "asOf": "2026-11-30"
  },
  {
   "id": "bangkok-eat-5",
@@ -1295,7 +1295,7 @@
   "walk": "",
   "source": "MICHELIN Guide",
   "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/jay-fai",
-  "asOf": "2026-10-18"
+  "asOf": "2026-11-30"
  },
  {
   "id": "bangkok-eat-6",
@@ -1317,7 +1317,7 @@
   "walk": "",
   "source": "MICHELIN Guide",
   "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/guay-jub-mr-joe",
-  "asOf": "2026-10-18"
+  "asOf": "2026-11-30"
  },
  {
   "id": "bangkok-eat-7",
@@ -1339,7 +1339,7 @@
   "walk": "",
   "source": "MICHELIN Guide",
   "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurant/k-panich",
-  "asOf": "2026-10-18"
+  "asOf": "2026-11-30"
  },
  {
   "id": "bangkok-eat-8",
@@ -1361,7 +1361,7 @@
   "walk": "",
   "source": "SilverKris",
   "url": "https://silverkris.singaporeair.com/experience/food-drink/the-2026-guide-to-bangkoks-best-cocktail-bars/",
-  "asOf": "2026-10-18"
+  "asOf": "2026-11-30"
  },
  {
   "id": "bangkok-near-1",
