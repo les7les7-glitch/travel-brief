@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-01-goldcoast",
+  "date": "2026-12-01",
+  "dateLabel": "12월 1일",
+  "place": "골드코스트, 호주",
+  "headline": "한여름 골드코스트, 갓 연 안다즈 풀 클럽",
+  "why": "12~2월은 골드코스트의 한여름 해변 시즌이고, 11월 브로드비치의 더 스타 복합 리조트에 안다즈가 호주 첫 호텔을 막 열었어요.",
+  "stay": "안다즈 골드코스트: 더 스타 골드코스트 타워 2에 객실·스위트 202개로 들어섰고, 전 객실 테라스를 단 8층 시그니처 플로어와 49㎡ 테라스의 펜트하우스 스위트, 야자수 둘러싼 풀 클럽, 크리스털 구체 천장 로비가 눈에 띄어요.",
+  "getThere": "대한항공 인천–브리즈번 직항이 약 9시간 40분 걸리고, 브리즈번에서 골드코스트까지는 차로 약 1시간이에요.",
+  "bestTime": "12월~2월",
+  "source": "Hospitality Net",
+  "url": "https://www.hospitalitynet.org/announcement/41015431/andaz-makes-its-australian-debut-with-the-opening-of-andaz-gold-coast",
+  "photo": "https://images.unsplash.com/photo-1607309843659-f4ad95cf3277",
+  "photoCredit": "City of Gold Coast · Unsplash",
+  "photoPage": "https://unsplash.com/photos/aerial-view-of-city-buildings-near-sea-during-daytime-O3ji6Tv0PtY"
+ },
+ {
   "id": "2026-11-30-colombo",
   "date": "2026-11-30",
   "dateLabel": "11월 30일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1525625293386-3f8f99389edd",
   "photoCredit": "Hu Chen · Unsplash",
   "photoPage": "https://unsplash.com/photos/marina-bay-sands-singapore-__cBlRzLSTg"
- },
- {
-  "id": "2026-11-01-hanoi",
-  "date": "2026-11-01",
-  "dateLabel": "11월 1일",
-  "place": "하노이, 베트남",
-  "headline": "선선하고 맑은 11월, 하노이 구시가지로",
-  "why": "하노이는 11월이 낮 22도 안팎에 비 오는 날이 닷새 남짓인 건기라 걸어서 구경하기 가장 좋은 때이고, 12월도 선선하고 비교적 건조해요.",
-  "stay": "페어몬트 하노이: 2026년 2월 호안끼엠 호수 근처 구시가지에 문을 연 베트남 첫 페어몬트로 241실이에요. 3,500㎡ 규모 시루아 스파와 도시를 내려다보는 루프톱 풀 테라스, 기둥 없는 대형 연회장을 갖췄어요.",
-  "getThere": "인천–노이바이 직항으로 약 4시간 40분~5시간이고, 대한항공 프레스티지 왕복 특가가 12월 출발 164만원대부터 나와 있어요.",
-  "bestTime": "11월~12월 초",
-  "source": "Hotel Online",
-  "url": "https://www.hotel-online.com/news/fairmont-hotels-resorts-arrives-in-vietnam-with-fairmont-hanoi",
-  "photo": "https://images.unsplash.com/photo-1753380226922-06a65b17ddf2",
-  "photoCredit": "Dat · Unsplash",
-  "photoPage": "https://unsplash.com/photos/red-bridge-over-a-lake-with-lush-trees-TXk5ne-Iv54"
  }
 ]
