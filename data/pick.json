@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-02-fukuoka",
+  "date": "2026-12-02",
+  "dateLabel": "12월 2일",
+  "place": "후쿠오카, 일본",
+  "headline": "크리스마스 마켓 한창인 후쿠오카 리츠칼튼",
+  "why": "하카타역 광장과 덴진 등 시내 곳곳의 크리스마스 어드벤트 마켓이 12월 25일까지 열리고, 호텔이 있는 다이묘 가든시티 광장에도 마켓이 서요. 1시간 반이면 닿는 짧은 연말 여행지로 좋아요.",
+  "stay": "더 리츠칼튼 후쿠오카: 2023년 6월 다이묘 가든시티 25층 타워에 문을 연 167실 호텔로, 객실은 최소 50㎡이고 24층에 수영장·스파·클럽 라운지와 하카타만 야경이 보이는 바가 있어요.",
+  "getThere": "대한항공·아시아나 등 인천–후쿠오카 직항이 약 1시간 25분 걸리고, 공항에서 덴진까지 지하철로 금방이에요.",
+  "bestTime": "12월 초~12월 25일",
+  "source": "Crossroad Fukuoka",
+  "url": "https://www.crossroadfukuoka.jp/en/articles/advent",
+  "photo": "https://images.unsplash.com/photo-1675149047607-287185e888f3",
+  "photoCredit": "Taewoo Kim · Unsplash",
+  "photoPage": "https://unsplash.com/ko/%EC%82%AC%EC%A7%84/%EB%86%92%EC%9D%80-%EA%B4%80%EC%A0%90%EC%97%90%EC%84%9C-%EB%B3%B8-%EB%B0%A4%EC%9D%98-%EB%8F%84%EC%8B%9C-%EC%A0%84%EB%A7%9D-klGmlD8Hflw"
+ },
+ {
   "id": "2026-12-01-goldcoast",
   "date": "2026-12-01",
   "dateLabel": "12월 1일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1642867783877-014b35ca6c0a",
   "photoCredit": "Ilia Bronskiy · Unsplash",
   "photoPage": "https://unsplash.com/photos/1FYxFwSiKkk"
- },
- {
-  "id": "2026-11-02-singapore",
-  "date": "2026-11-02",
-  "dateLabel": "11월 2일",
-  "place": "싱가포르",
-  "headline": "크리스마스 불빛 켜지는 싱가포르로",
-  "why": "오차드 로드 크리스마스 라이트업이 11월 17일부터 2027년 1월 3일까지 이어지고, 12월 24일 밤엔 도로를 막고 거리 파티가 열려요.",
-  "stay": "마리나 베이 샌즈: 약 1,850실 규모로, 17억 5천만 달러를 들인 객실 전면 개편을 2025년 마쳤고 스위트가 180실에서 775실로 늘었어요. 최상위 파이자 컬렉션 약 370실엔 버틀러 160명이 배치돼요.",
-  "getThere": "인천–창이 직항으로 약 6시간 30분 걸려요.",
-  "bestTime": "11월 중순~12월",
-  "source": "TTG Asia",
-  "url": "https://www.ttgasia.com/2025/05/20/marina-bay-sands-completes-hotel-room-renovations/",
-  "photo": "https://images.unsplash.com/photo-1525625293386-3f8f99389edd",
-  "photoCredit": "Hu Chen · Unsplash",
-  "photoPage": "https://unsplash.com/photos/marina-bay-sands-singapore-__cBlRzLSTg"
  }
 ]
