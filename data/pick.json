@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-04-prague",
+  "date": "2026-12-04",
+  "dateLabel": "12월 4일",
+  "place": "프라하, 체코",
+  "headline": "크리스마스 마켓이 한창인 겨울 프라하",
+  "why": "구시가지 광장과 바츨라프 광장 크리스마스 마켓이 11월 28일부터 1월 6일까지 매일 오전 10시~밤 10시에 열려요. 광장 한가운데 대형 트리와 공연이 이어져 연말 분위기가 가장 화려한 때예요.",
+  "stay": "페어몬트 골든 프라하: 1974년 브루탈리즘 건물을 6년에 걸쳐 고쳐 객실·스위트 320개로 다시 연 블타바 강변 호텔이에요. 마르틴 야네츠키의 로비 유리 작품, 8층 루프톱 레스토랑·바, L자형 실내외 수영장이 볼거리이고 구시가지 광장까지 걸어서 6분이에요.",
+  "getThere": "대한항공·아시아나가 인천–프라하 직항을 합쳐 주 7회(8월 기사 기준) 띄우고 약 13시간 30분 걸려요.",
+  "bestTime": "12월~1월 초",
+  "source": "Expats.cz",
+  "url": "https://www.expats.cz/czech-news/article/prague-christmas-markets-2026-when-they-open-and-where-to-go",
+  "photo": "https://images.unsplash.com/photo-1645536111601-af99b7e9cd70",
+  "photoCredit": "Leonhard Niederwimmer · Unsplash",
+  "photoPage": "https://unsplash.com/photos/a-view-of-a-city-with-a-river-running-through-it-UtbG6-r9mRQ"
+ },
+ {
   "id": "2026-12-03-singapore",
   "date": "2026-12-03",
   "dateLabel": "12월 3일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1470214203634-e436a8848e23",
   "photoCredit": "Ishan @seefromthesky · Unsplash",
   "photoPage": "https://unsplash.com/photos/aerial-photography-of-resort-villa-on-water-GSZQ_eupukE"
- },
- {
-  "id": "2026-11-04-shanghai",
-  "date": "2026-11-04",
-  "dateLabel": "11월 4일",
-  "place": "상하이, 중국",
-  "headline": "플라타너스 물드는 상하이, 새 월도프로",
-  "why": "11월 하순 상하이는 맑고 선선해(7~15℃) 쓰난루·우캉루 플라타너스 길이 가장 노랗게 물들어요. 힐튼 ‘모어 포인츠 투 플레이’에 등록하면 12월 31일까지 럭셔리 호텔 숙박마다 3,000포인트를 더 받아요.",
-  "stay": "월도프 아스토리아 상하이 첸탄: 2025년 10월 황푸강 남쪽 ‘뉴 번드’에 문 연 KPF 설계 호텔로, 객실 204개가 모두 52㎡ 이상이고 넓은 발코니에서 강이 보여요. 유리 천장 아래 25m 실내 수영장과 강변 테라스 셰프스 테이블이 있어요.",
-  "getThere": "인천–상하이 푸둥 직항이 매일 여러 편 있고 약 2시간 15분 걸려요.",
-  "bestTime": "11월 하순~12월 초",
-  "source": "China Highlights",
-  "url": "https://www.chinahighlights.com/shanghai/weather/november.htm",
-  "photo": "https://images.unsplash.com/photo-1767187571489-e2499f056f74",
-  "photoCredit": "Martin Katler · Unsplash",
-  "photoPage": "https://unsplash.com/photos/city-skyline-with-illuminated-skyscrapers-at-night-7lnzbXX_M3Q"
  }
 ]
