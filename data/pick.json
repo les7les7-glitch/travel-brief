@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-06-hanoi",
+  "date": "2026-12-06",
+  "dateLabel": "12월 6일",
+  "place": "하노이, 베트남",
+  "headline": "선선한 겨울 하노이, 베트남 첫 페어몬트로",
+  "why": "12월 하노이는 건기에 접어들어 낮 15~22도로 선선하고 습도가 낮아 구시가지와 호안끼엠 호수를 걷기 좋아요. 다만 흐리고 안개 낀 날이 많으니 겉옷을 챙기세요.",
+  "stay": "페어몬트 하노이: 2026년 문을 연 베트남 첫 페어몬트로 객실 241개(페어몬트 골드 38실·스위트 12실)이고, 프렌치 콜로니얼과 인도차이나 양식을 섞은 건물에 루프톱 수영장과 3,500㎡ 웰니스 센터가 있어요. 호안끼엠 프렌치 쿼터에 있어요.",
+  "getThere": "인천–노이바이는 직항으로 약 4시간 40분~5시간 걸리고, 대한항공 프레스티지로도 갈 수 있어요.",
+  "bestTime": "12월·3~4월",
+  "source": "Wallpaper*",
+  "url": "https://www.wallpaper.com/travel/hotels/fairmont-hanoi-review",
+  "photo": "https://images.unsplash.com/photo-1753380226922-06a65b17ddf2",
+  "photoCredit": "Dat · Unsplash",
+  "photoPage": "https://unsplash.com/photos/red-bridge-over-a-lake-with-lush-trees-TXk5ne-Iv54"
+ },
+ {
   "id": "2026-12-05-manila",
   "date": "2026-12-05",
   "dateLabel": "12월 5일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1546268060-2592ff93ee24",
   "photoCredit": "Jamie Davies · Unsplash",
   "photoPage": "https://unsplash.com/photos/sydney-harbour-bridge-and-opera-house-Hao52Fu9-F8"
- },
- {
-  "id": "2026-11-06-sapporo",
-  "date": "2026-11-06",
-  "dateLabel": "11월 6일",
-  "place": "삿포로, 일본",
-  "headline": "새 인터컨티넨탈과 함께 보는 삿포로 눈축제",
-  "why": "12월부터 눈이 쌓이는 겨울 삿포로는 2027년 2월 4~11일 오도리·스스키노·쓰도무에서 눈축제가 열려요. 2시간 40분이면 닿는 가까운 겨울 여행지예요.",
-  "stay": "인터컨티넨탈 삿포로: 2025년 10월 릴락 스퀘어 9~14층에 문을 연 149실(스위트 13실) 호텔로, 도요히라강과 나카지마 공원이 내려다보여요. 스카이라인이 보이는 실내 온수 수영장, 클럽 라운지, 벽난로를 둔 노르바 라운지 & 바가 있어요.",
-  "getThere": "인천–신치토세 직항으로 약 2시간 40분 걸리고, 공항에서 삿포로역까지 기차로 약 40분이에요.",
-  "bestTime": "12월~2월(눈축제 2월 4~11일)",
-  "source": "Travel Market Report",
-  "url": "https://www.travelmarketreport.com/hotels-resorts/articles/new-opening-intercontinental-sapporo-on-hokkaido-japan",
-  "photo": "https://images.unsplash.com/photo-1736156725121-027231636f9d",
-  "photoCredit": "Dominic Kurniawan Suryaputra · Unsplash",
-  "photoPage": "https://unsplash.com/photos/a-city-street-covered-in-snow-next-to-a-tall-building-UUR3lJFPlQs"
  }
 ]
