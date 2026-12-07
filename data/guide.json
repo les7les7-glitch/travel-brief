@@ -1691,7 +1691,7 @@
   "walk": "",
   "source": "리젠트 푸꾸옥 공식 사이트",
   "url": "https://phuquoc.regenthotels.com/dining/oku",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-07"
  },
  {
   "id": "phuquoc-eat-2",
@@ -1708,12 +1708,12 @@
   "mode": "",
   "category": "파인다이닝",
   "price": 4,
-  "priceText": "8코스 테이스팅 ₫4,988,000++",
-  "tip": "매일 18:00~22:00 운영하고 드레스 코드는 스마트 캐주얼이에요.",
+  "priceText": "8코스·6코스 세트 메뉴",
+  "tip": "매일 18:00~22:00 운영하고 SevenRooms나 전화로 예약할 수 있어요. 드레스 코드는 스마트 캐주얼이에요.",
   "walk": "",
-  "source": "Business Today",
-  "url": "https://www.businesstoday.com.my/2026/04/17/this-new-tasting-menu-at-pink-pearl-is-turning-heads-in-phu-quoc/",
-  "asOf": "2026-10-18"
+  "source": "핑크 펄 공식 사이트",
+  "url": "https://pinkpearlrestaurant.com",
+  "asOf": "2026-12-07"
  },
  {
   "id": "phuquoc-eat-3",
@@ -1730,12 +1730,12 @@
   "mode": "",
   "category": "현지 맛집",
   "price": 1,
-  "priceText": "한 그릇 ₫40,000~95,000",
-  "tip": "지점이 여러 곳이며 쩐흥다오 71A 지점은 매일 07:00~21:15에 열어요.",
+  "priceText": "한 그릇 ₫50,000~80,000",
+  "tip": "원조점은 야시장 근처 바익당 28번지로 07:00~23:45쯤 열고, 8~10시·18~20시가 가장 붐벼요.",
   "walk": "",
-  "source": "Vinpearl",
-  "url": "https://vinpearl.com/vi/review-tho-dia-dia-chi-an-bun-quay-phu-quoc-ngon-nuc-tieng",
-  "asOf": "2026-10-18"
+  "source": "Sun Paradise Land",
+  "url": "https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/dia-chi-bun-quay-kien-xay-goc-tai-phu-quoc-va-kinh-nghiem-thuong-thuc-25967",
+  "asOf": "2026-12-07"
  },
  {
   "id": "phuquoc-eat-4",
@@ -1753,11 +1753,11 @@
   "category": "현지 맛집",
   "price": 2,
   "priceText": "요리 ₫150,000부터",
-  "tip": "피크 시간대엔 자주 붐벼요.",
+  "tip": "10:00~23:00 영업하고 피크 시간대엔 자주 붐벼요.",
   "walk": "",
   "source": "Sun Paradise Land",
   "url": "https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/goi-ca-trich-phu-quoc-dac-san-niu-chan-moi-du-khach-toi-dao-ngoc-18478",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-07"
  },
  {
   "id": "phuquoc-eat-5",
@@ -1779,7 +1779,7 @@
   "walk": "",
   "source": "리젠트 푸꾸옥 공식 사이트",
   "url": "https://phuquoc.regenthotels.com/dining/fu-bar",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-07"
  },
  {
   "id": "phuquoc-eat-6",
@@ -1801,7 +1801,7 @@
   "walk": "",
   "source": "리젠트 푸꾸옥 공식 사이트",
   "url": "https://phuquoc.regenthotels.com/dining/bar-jade",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-07"
  },
  {
   "id": "phuquoc-eat-7",
@@ -1819,11 +1819,11 @@
   "category": "카페",
   "price": 2,
   "priceText": "",
-  "tip": "매일 07:30~23:00 열고 한국어 메뉴가 있어요.",
+  "tip": "대략 07:30~22:30에 열지만 출처마다 시간이 달라 가기 전에 확인하세요. 한국어 메뉴가 있어요.",
   "walk": "",
   "source": "Sun Paradise Land",
   "url": "https://sunparadiseland.com/en/tin-tuc/dragonfly-bistro-skybar-phu-quoc-with-a-stunning-photo-worthy-view-12984",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-07"
  },
  {
   "id": "phuquoc-near-1",

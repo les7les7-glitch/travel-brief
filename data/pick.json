@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-07-lasvegas",
+  "date": "2026-12-07",
+  "dateLabel": "12월 7일",
+  "place": "라스베이거스, 미국",
+  "headline": "연말 라스베이거스, 67층 퐁텐블로로",
+  "why": "12월 라스베이거스는 비가 거의 없고 낮엔 선선해 스트립을 걷기 좋고, 새해 자정엔 스트립 호텔 여러 곳 옥상에서 한꺼번에 불꽃을 쏘아 올려요. 지난 새해엔 퐁텐블로도 발사 지점 중 하나였어요.",
+  "stay": "퐁텐블로 라스베이거스: 2023년 12월 문을 연 67층·3,644실 메가 리조트로, 아르데코풍 인테리어에 약 2.4헥타르 풀 지구, 5,100㎡ 라피스 스파, 3,800석 공연장이 있어요. 2025년 미쉐린 키를 받았어요.",
+  "getThere": "대한항공이 인천–라스베이거스를 매일 직항(KE005, 밤 9시 출발)으로 운항해 약 11시간 걸리고, 프레스티지석으로 갈 수 있어요.",
+  "bestTime": "12월~1월 초·3~5월",
+  "source": "Elite Traveler",
+  "url": "https://elitetraveler.com/travel/news/fontainebleau-las-vegas",
+  "photo": "https://images.unsplash.com/photo-1772314323794-1480138dd3f9",
+  "photoCredit": "Scott K · Unsplash",
+  "photoPage": "https://unsplash.com/photos/las-vegas-strip-with-bellagio-fountains-at-twilight-jlTy96QYNRU"
+ },
+ {
   "id": "2026-12-06-hanoi",
   "date": "2026-12-06",
   "dateLabel": "12월 6일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1779709675697-72a29ed454ae",
   "photoCredit": "A. L. Brown · Unsplash",
   "photoPage": "https://unsplash.com/photos/3bqCvxy-mVY"
- },
- {
-  "id": "2026-11-07-sydney",
-  "date": "2026-11-07",
-  "dateLabel": "11월 7일",
-  "place": "시드니, 호주",
-  "headline": "초여름 하버 시드니, 크라운 타워 라군 풀에서",
-  "why": "남반구 시드니는 11월 말부터 초여름으로 접어들어 하버 산책과 본다이 해변을 즐기기 좋아요. 짧은 일정보다 4~5박으로 길게 다녀오기 좋은 롱홀 여행지예요.",
-  "stay": "크라운 타워 시드니: 바랑가루에 선 높이 약 270m 타워의 아래층에 약 350실이 있고, 5층에는 카바나를 둔 하버 뷰 인피니티 라군 풀이 있어요. 크리스털 LED 샹들리에 '오큘러스'가 걸린 로비와 TWR 바, 노부 시드니가 있어요.",
-  "getThere": "인천–시드니 직항으로 약 10시간 걸리고, 대한항공 프레스티지 왕복은 2027년 2월 말 일정 기준 391만 4,600원부터예요.",
-  "bestTime": "11월 하순~12월 초",
-  "source": "Executive Traveller",
-  "url": "https://www.executivetraveller.com/crown-towers-sydney-hotel-review",
-  "photo": "https://images.unsplash.com/photo-1546268060-2592ff93ee24",
-  "photoCredit": "Jamie Davies · Unsplash",
-  "photoPage": "https://unsplash.com/photos/sydney-harbour-bridge-and-opera-house-Hao52Fu9-F8"
  }
 ]
