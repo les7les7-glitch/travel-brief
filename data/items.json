@@ -1,22 +1,5 @@
 [
  {
-  "id": "qatar-buy-avios-70-2026-12",
-  "section": "promo",
-  "program": "카타르 프리빌리지 클럽",
-  "title": "카타르 Avios 구매 최대 70% 보너스, 12월 7일 마감",
-  "summary": "카타르항공 프리빌리지 클럽이 Avios 구매 보너스를 열었어요. 32,000~64,000 Avios는 50%, 66,000 Avios 이상은 70% 보너스로 Avios당 약 1.35센트이고, 보너스 전 기준 연 25만 Avios까지 살 수 있어요(타깃 오퍼라 로그인해서 확인).",
-  "tip": "구매하면 잔액 전체 유효기간(36개월)이 다시 늘어나니, 카타르·BA 비즈니스 발권 계획이 있을 때만 필요한 만큼 사세요.",
-  "source": "The MileLion",
-  "url": "https://milelion.com/2026/12/04/qatar-airways-offering-up-to-70-bonus-on-avios-purchases-2/",
-  "date": "2026-12-04",
-  "dateLabel": "12월 4일",
-  "due": "2026-12-07",
-  "dueLabel": "12월 7일 마감",
-  "dueKind": "deadline",
-  "priority": 1,
-  "added": "2026-12-05"
- },
- {
   "id": "marriott-buy-points-45-2026-12",
   "section": "promo",
   "program": "메리어트 본보이",
@@ -629,20 +612,37 @@
   "added": "2026-12-07"
  },
  {
-  "id": "gajoen-tokyo-lxr-2026-12",
-  "section": "hotel",
-  "program": "힐튼 아너스",
-  "title": "도쿄 호텔 가조엔, 힐튼 LXR로 12월 3일 그랜드 오픈",
-  "summary": "메구로의 옛 호텔 가조엔 도쿄가 '가조엔 도쿄, LXR 호텔 & 리조트'로 바뀌어 12월 3일 그랜드 오픈했어요. 교토 로쿠에 이은 일본 두 번째 LXR이고, 리뉴얼한 객실 11실엔 모두 전용 사우나가 있어요.",
-  "tip": "힐튼 아너스로 예약하고 포인트를 쌓을 수 있어요.",
-  "source": "Travel Voice",
-  "url": "https://www.travelvoice.jp/english/20261203-160961",
-  "date": "2026-12-03",
-  "dateLabel": "12월 3일",
+  "id": "qatar-privilege-deals-25-2026-12",
+  "section": "promo",
+  "program": "카타르 프리빌리지 클럽",
+  "title": "카타르항공 일부 노선 마일 항공권 25% 할인",
+  "summary": "12월 5~14일 예약, 2027년 1월 31일까지 탑승하는 일부 노선 마일 항공권(퍼스트·비즈니스·이코노미)을 25% 깎아줘요. 아시아에선 쿠알라룸푸르·자카르타 출발이 퍼스트·비즈니스 대상이고, 서울은 포함되지 않아요.",
+  "tip": "BA 클럽 Avios는 카타르로 먼저 옮겨야 할인가가 보이고, 연말 날짜는 피크 요금 기준이라 할인 폭을 확인하세요.",
+  "source": "The MileLion",
+  "url": "https://milelion.com/2026/12/07/qatar-airways-privilege-deals-save-25-off-selected-awards-for-december-2026-and-january-2027/",
+  "date": "2026-12-07",
+  "dateLabel": "12월 7일",
+  "due": "2026-12-14",
+  "dueLabel": "12월 14일 예약 마감",
+  "dueKind": "deadline",
+  "priority": 2,
+  "added": "2026-12-08"
+ },
+ {
+  "id": "klm-long-haul-cancellations-2026-12",
+  "section": "air",
+  "program": "KLM",
+  "title": "KLM, 연말 장거리 최대 92편 결항",
+  "summary": "장거리 기재 68대 중 8대(777 4대, 787-9 4대)가 정비 문제와 부품 지연으로 묶여 12월 하순 장거리편을 최대 92편 취소해요. 대상 노선 목록은 공개하지 않았고, 가능하면 하루 여러 편 뜨는 노선에서 줄인다고 해요.",
+  "tip": "12월 하순 KLM 장거리편이 있으면 예약 상태를 확인하세요. 결항되면 대체편이나 환불을 받을 수 있어요.",
+  "source": "One Mile at a Time",
+  "url": "https://onemileatatime.com/news/grounded-planes-cause-klm-cancel-long-haul-flights-holidays/",
+  "date": "2026-12-07",
+  "dateLabel": "12월 7일",
   "due": "",
   "dueLabel": "",
   "dueKind": "",
-  "priority": 3,
-  "added": "2026-12-07"
+  "priority": 2,
+  "added": "2026-12-08"
  }
 ]
