@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-09-maldives",
+  "date": "2026-12-09",
+  "dateLabel": "12월 9일",
+  "place": "몰디브",
+  "headline": "건기 시작한 몰디브, 리츠칼튼 원형 빌라로",
+  "why": "12월부터 북동 몬순이 불며 맑은 날이 늘고, 1~3월엔 하루 9시간쯤 해가 나는 최적기예요. 크리스마스 무렵 요금이 가장 비싸니 1월 이후가 노려볼 만해요.",
+  "stay": "리츠칼튼 몰디브 파리 아일랜드: 2021년 문을 연 빌라 100채 리조트로, 케리 힐 아키텍츠가 설계한 원형 수상 빌라마다 전용 인피니티 풀과 24시간 버틀러 ‘아리스 미하’가 있어요.",
+  "getThere": "인천–말레 직항은 없고 싱가포르항공으로 싱가포르를 거치는 길이 보통 가장 빨라 총 약 14시간 걸리며, 말레에서 리조트까지는 스피드보트로 가요.",
+  "bestTime": "1월~3월(12월부터 건기)",
+  "source": "Lonely Planet",
+  "url": "https://www.lonelyplanet.com/articles/best-time-to-travel-to-maldives",
+  "photo": "https://images.unsplash.com/photo-1470214203634-e436a8848e23",
+  "photoCredit": "Ishan @seefromthesky · Unsplash",
+  "photoPage": "https://unsplash.com/photos/aerial-photography-of-resort-villa-on-water-GSZQ_eupukE"
+ },
+ {
   "id": "2026-12-08-sapporo",
   "date": "2026-12-08",
   "dateLabel": "12월 8일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1499092346589-b9b6be3e94b2",
   "photoCredit": "Patrick Tomasso · Unsplash",
   "photoPage": "https://unsplash.com/photos/manhattan-skyline-and-brooklyn-bridge-SVVTZtTGyaU"
- },
- {
-  "id": "2026-11-09-sanya",
-  "date": "2026-11-09",
-  "dateLabel": "11월 9일",
-  "place": "싼야, 중국",
-  "headline": "건기 시작한 싼야, 초대형 아틀란티스로",
-  "why": "하이난 남단 싼야는 11월부터 4월까지 건기라 한국이 추워질 때 따뜻한 바다를 즐기기 좋아요. 아틀란티스 싼야는 올해 워터파크 운영 시간을 늘리고 바다거북 보호소를 새로 여는 등 시설을 손봤어요.",
-  "stay": "아틀란티스 싼야: 2018년 하이탕완에 문을 연 1,314실 규모의 바다 테마 리조트로, 로스트 체임버스 수족관과 돌핀 케이, 7,000㎡ 파도풀이 있는 아쿠아벤처 워터파크, 상설 공연 C 쇼를 갖췄어요.",
-  "getThere": "인천–싼야 직항은 없어 중국 도시를 한 번 거쳐 약 6~8시간 걸려요.",
-  "bestTime": "11월~4월",
-  "source": "Mann Publications (PR Newswire)",
-  "url": "https://www.mannpublications.com/mannabouttown/2026/05/28/atlantis-sanya-readies-for-summer-tourism-market/",
-  "photo": "https://images.unsplash.com/photo-1710428447167-ef713a6f42b9",
-  "photoCredit": "carl wong · Unsplash",
-  "photoPage": "https://unsplash.com/ko/%EC%82%AC%EC%A7%84/%EC%95%BC%EC%9E%90%EC%88%98%EC%99%80-%ED%91%B8%EB%A5%B8-%EB%AC%BC%EC%9D%B4-%EC%9E%88%EB%8A%94-%EB%AA%A8%EB%9E%98-%ED%95%B4%EB%B3%80-cuvSyTHb6_8"
  }
 ]
