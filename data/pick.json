@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-10-nagoya",
+  "date": "2026-12-10",
+  "dateLabel": "12월 10일",
+  "place": "나고야, 일본",
+  "headline": "빛의 터널 나바나노사토와 새 콘래드",
+  "why": "근교 나바나노사토 겨울 일루미네이션이 5월 31일까지 이어지고, 나고야역에서 약 30분이면 닿아요. 12월 23~25일엔 현장 표를 팔지 않으니 미리 사야 해요.",
+  "stay": "콘래드 나고야: 2026년 8월 문을 연 170실 호텔로, 사카에 최고층 빌딩 ‘더 랜드마크 나고야 사카에’ 상층에 있어요. 객실이 모두 50㎡ 넘고 루프톱 바 하우스 오브 몬, 실내 수영장이 있으며 사카에역과 바로 이어져요. 대시보드의 힐튼 포인트 구매 120% 보너스로 숙박을 노려볼 수 있어요.",
+  "getThere": "인천–주부(센트레어) 직항으로 약 1시간 50분이면 가요.",
+  "bestTime": "12월~2월(일루미네이션)",
+  "source": "Japan Travel",
+  "url": "https://en.japantravel.com/event/nabana-no-sato-winter-illumination/121",
+  "photo": "https://images.unsplash.com/photo-1779709675697-72a29ed454ae",
+  "photoCredit": "A. L. Brown · Unsplash",
+  "photoPage": "https://unsplash.com/photos/3bqCvxy-mVY"
+ },
+ {
   "id": "2026-12-09-maldives",
   "date": "2026-12-09",
   "dateLabel": "12월 9일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1714240230125-531572031bbf",
   "photoCredit": "Nopparuj Lamaikul · Unsplash",
   "photoPage": "https://unsplash.com/photos/sZicNHRV404"
- },
- {
-  "id": "2026-11-10-newyork",
-  "date": "2026-11-10",
-  "dateLabel": "11월 10일",
-  "place": "뉴욕, 미국",
-  "headline": "연말 뉴욕, 다시 태어난 월도프 아스토리아로",
-  "why": "12월 2일 록펠러 센터 트리 점등을 시작으로 뉴욕이 가장 화려해지는 연말 시즌이에요. 힐튼 ‘모어 포인츠 투 플레이’에 등록하면 12월 31일까지 럭셔리 숙박마다 3,000포인트를 더 받아요.",
-  "stay": "월도프 아스토리아 뉴욕: 2017년 문을 닫고 약 8년간 복원해 2025년 다시 연 아르데코 랜드마크로, 1,400실을 375실로 줄여 객실 대부분이 약 53㎡를 넘어요. 1931년 모습을 살린 피콕 앨리와 그랜드 볼룸, 두 층짜리 브라세리 렉스 야드가 있어요.",
-  "getThere": "인천–JFK는 대한항공·아시아나 직항으로 약 14시간 걸려요.",
-  "bestTime": "11월 말~12월",
-  "source": "6sqft",
-  "url": "https://www.6sqft.com/waldorf-astoria-new-york-reopens-for-the-first-time-since-2017/",
-  "photo": "https://images.unsplash.com/photo-1499092346589-b9b6be3e94b2",
-  "photoCredit": "Patrick Tomasso · Unsplash",
-  "photoPage": "https://unsplash.com/photos/manhattan-skyline-and-brooklyn-bridge-SVVTZtTGyaU"
  }
 ]
