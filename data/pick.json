@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-11-khaoyai",
+  "date": "2026-12-11",
+  "dateLabel": "12월 11일",
+  "place": "카오야이, 태국",
+  "headline": "벤슬리 기차 리조트에서 맞는 건기",
+  "why": "12월은 카오야이가 가장 맑은 때로, 낮 최고 약 27℃에 하루 9시간가량 해가 나요. 1~3월에 묵으면 대시보드의 IHG 겨울 프로모션도 노려볼 수 있어요.",
+  "stay": "인터컨티넨탈 카오야이 리조트: 빌 벤슬리가 디자인해 2022년 문을 열었고, 태국 곳곳에서 되살린 옛 기차 객차 19량을 스위트와 빌라로 꾸몄어요. 옛 역 매표소를 본뜬 로비와 객차 안 브라세리·바가 볼거리예요.",
+  "getThere": "인천–방콕 직항 약 6시간 뒤, 방콕에서 북동쪽으로 약 130km를 차로 2~3시간 달려요.",
+  "bestTime": "11월~2월 건기",
+  "source": "MICHELIN Guide",
+  "url": "https://guide.michelin.com/en/article/travel/intercontinental-khao-yai-thailand-michelin-guide-signature-space",
+  "photo": "https://images.unsplash.com/photo-1748966006345-ea3c0ca397e9",
+  "photoCredit": "Nopparuj Lamaikul · Unsplash",
+  "photoPage": "https://unsplash.com/ko/%EC%82%AC%EC%A7%84/%ED%9D%90%EB%A6%B0-%ED%95%98%EB%8A%98-%EC%95%84%EB%9E%98-%EB%AC%B4%EC%84%B1%ED%95%9C-%EB%82%98%EB%AC%B4%EB%A1%9C-%EB%91%98%EB%9F%AC%EC%8B%B8%EC%9D%B8-%EB%85%B9%EC%83%89-%EB%93%A4%ED%8C%90-Y91TXOjuMmE"
+ },
+ {
   "id": "2026-12-10-nagoya",
   "date": "2026-12-10",
   "dateLabel": "12월 10일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1605593786345-9b54ee9a15a0",
   "photoCredit": "Asmut Dante · Unsplash",
   "photoPage": "https://unsplash.com/photos/snow-covered-mountain-near-lake-under-blue-sky-during-daytime-RNP71rxjtt8"
- },
- {
-  "id": "2026-11-11-chiangmai",
-  "date": "2026-11-11",
-  "dateLabel": "11월 11일",
-  "place": "치앙마이, 태국",
-  "headline": "풍등이 하늘을 채우는 이펭 축제의 치앙마이",
-  "why": "11월 24~25일 이펭·로이끄라통 축제 때 밤하늘에 풍등이 오르고 강에는 끄라통이 떠요. 11월부터 2월까지는 선선한 건기라 구시가 사원과 도이수텝 산을 걷기에도 좋아요.",
-  "stay": "인터컨티넨탈 치앙마이 더 매핑: 30년 된 임페리얼 매핑 호텔을 고쳐 2023년 문을 연 240실 호텔로, 란나 전통을 살린 객실에서 구시가나 도이수텝 산이 보여요. 16층에는 중식당과 스카이 바가 있어요.",
-  "getThere": "인천–치앙마이는 대한항공·진에어·제주항공 등 직항으로 약 6시간 걸려요.",
-  "bestTime": "11월 하순~2월",
-  "source": "Luxury Travel Advisor",
-  "url": "https://www.luxurytraveladvisor.com/hotels/thailands-intercontinental-chiang-mai-mae-ping-opens",
-  "photo": "https://images.unsplash.com/photo-1714240230125-531572031bbf",
-  "photoCredit": "Nopparuj Lamaikul · Unsplash",
-  "photoPage": "https://unsplash.com/photos/sZicNHRV404"
  }
 ]
