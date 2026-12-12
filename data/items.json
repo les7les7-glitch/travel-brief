@@ -34,23 +34,6 @@
   "added": "2026-12-11"
  },
  {
-  "id": "ke-icn-t2-lounges-guide-2026-12",
-  "section": "air",
-  "program": "대한항공",
-  "title": "인천 T2 대한항공 라운지 7곳 비교",
-  "summary": "1,100억 원을 들인 개편으로 T2 라운지 면적이 5,100㎡에서 1만 2천㎡ 넘게 늘었고, 2026년 4월 연 921㎡ 일등석 라운지엔 프라이빗 룸 11개가 있어요. 조용히 쉬려면 탑승동 끝의 프레스티지 가든 동·서편을 추천해요.",
-  "tip": "일등석 라운지는 대한항공 일등석 탑승객만 들어갈 수 있어요.",
-  "source": "Head for Points",
-  "url": "https://www.headforpoints.com/2026/12/10/korean-air-lounges-in-incheon/",
-  "date": "2026-12-10",
-  "dateLabel": "12월 10일",
-  "due": "",
-  "dueLabel": "",
-  "dueKind": "",
-  "priority": 3,
-  "added": "2026-12-11"
- },
- {
   "id": "hotel-the-mitsui-hakone-2026-12",
   "section": "hotel",
   "program": "럭셔리 컬렉션 · 메리어트",
@@ -117,23 +100,6 @@
   "dueKind": "",
   "priority": 1,
   "added": "2026-11-27"
- },
- {
-  "id": "ihg-buy-points-100-2026-12",
-  "section": "promo",
-  "program": "IHG 원 리워즈",
-  "title": "IHG 포인트 구매 100% 보너스, 한도도 늘어",
-  "summary": "12월 11일(미 동부시간)까지 한 번에 3만 포인트 이상 사면 100% 보너스를 줘요. 올해 구매 한도가 보너스 전 30만 포인트로 늘었고, 최고 구간에서는 포인트당 0.5센트예요.",
-  "tip": "계정마다 조건이 다를 수 있으니 로그인해서 확인하고, 식스센스·리젠트처럼 현금가가 비싼 숙박에 쓸 계획이 있을 때만 사세요.",
-  "source": "One Mile at a Time",
-  "url": "https://onemileatatime.com/deals/buy-ihg-one-rewards-points/",
-  "date": "2026-11-23",
-  "dateLabel": "11월 23일",
-  "due": "2026-12-11",
-  "dueLabel": "12월 11일 마감",
-  "dueKind": "deadline",
-  "priority": 2,
-  "added": "2026-11-24"
  },
  {
   "id": "qatar-privilege-deals-25-2026-12",
@@ -661,5 +627,39 @@
   "dueKind": "event",
   "priority": 2,
   "added": "2026-12-10"
+ },
+ {
+  "id": "etihad-hyatt-partnership-2026-12",
+  "section": "promo",
+  "program": "에티하드 게스트",
+  "title": "에티하드·하얏트 제휴: 이중 적립과 포인트 전환",
+  "summary": "12월 10일부터 계정을 연동하면 에티하드 탑승 시 1달러당 하얏트 1포인트, 하얏트 숙박 시 실버 이상 회원은 1달러당 에티하드 1마일을 더 받아요. 두 프로그램 간 전환은 2.5:1(최소 5,000)이고, 2027년엔 90일 등급 챌린지도 나와요.",
+  "tip": "에티하드 마일이 애매하게 남았다면 하얏트 포인트로 옮기는 출구가 생긴 셈이에요.",
+  "source": "Head for Points",
+  "url": "https://www.headforpoints.com/2026/12/11/hyatt-and-etihad-announce-loyalty-partnership/",
+  "date": "2026-12-11",
+  "dateLabel": "12월 11일",
+  "due": "",
+  "dueLabel": "",
+  "dueKind": "",
+  "priority": 2,
+  "added": "2026-12-12"
+ },
+ {
+  "id": "etihad-first-class-expansion-2026-12",
+  "section": "air",
+  "program": "에티하드항공",
+  "title": "에티하드, 프리미엄 이코노미 대신 퍼스트 확대",
+  "summary": "에티하드는 프리미엄 이코노미를 도입하지 않고, 2035년까지 하루 약 800석 규모로 퍼스트를 늘린다고 밝혔어요. 비즈니스 앞줄을 키운 새 퍼스트가 A321LR에 2석, A330neo에 4석 들어가 2027년 9월부터 운항할 예정이에요.",
+  "tip": "",
+  "source": "Executive Traveller",
+  "url": "https://www.executivetraveller.com/news/etihad-first-class-premium-economy",
+  "date": "2026-12-11",
+  "dateLabel": "12월 11일",
+  "due": "",
+  "dueLabel": "",
+  "dueKind": "",
+  "priority": 3,
+  "added": "2026-12-12"
  }
 ]
