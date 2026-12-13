@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-13-guangzhou",
+  "date": "2026-12-13",
+  "dateLabel": "12월 13일",
+  "place": "광저우, 중국",
+  "headline": "108층 꼭대기 호텔에서 보는 주장 야경",
+  "why": "중국이 한국인 30일 무비자 입국을 2028년 말까지 2년 더 연장해 부담 없이 다녀오기 좋아요. 12월은 비가 적고 선선해 도시 산책하기 좋은 때예요.",
+  "stay": "로즈우드 광저우: 2019년 문을 연 251실 호텔로, 광저우에서 가장 높은 축인 CTF 금융센터 상층부를 쓰고 있어요. 하늘 로비와 테라스, 바 ‘투 하이’에서 주장 신도시 야경이 발아래로 펼쳐져요.",
+  "getThere": "인천–광저우는 대한항공·아시아나·중국남방항공 직항이 매일 여러 편 있고 약 4시간 걸려요.",
+  "bestTime": "12월~2월 건기",
+  "source": "Korea JoongAng Daily",
+  "url": "https://www.koreajoongangdaily.com/korea/china-extends-visafree-entry-for-koreans-allowing-30day-stays-through-end-of-2028/13000768",
+  "photo": "https://images.unsplash.com/photo-1563090162-6b4c2a20d658",
+  "photoCredit": "Lycheeart · Unsplash",
+  "photoPage": "https://unsplash.com/photos/a-very-tall-tower-towering-over-a-city-next-to-a-river-BZG5p-u35tI"
+ },
+ {
   "id": "2026-12-12-sydney",
   "date": "2026-12-12",
   "dateLabel": "12월 12일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1571555788467-71d9e3add426",
   "photoCredit": "Dave Weatherall · Unsplash",
   "photoPage": "https://unsplash.com/photos/green-and-red-pagoda-temple-ZAwMMAoabrU"
- },
- {
-  "id": "2026-11-13-melbourne",
-  "date": "2026-11-13",
-  "dateLabel": "11월 13일",
-  "place": "멜버른, 호주",
-  "headline": "여름 직항 타고 멜버른, 80층 리츠칼튼으로",
-  "why": "대한항공 인천–멜버른 직항이 12월 18일부터 3월 14일까지 주 3회 운항하고, 1월 11~31일엔 멜버른 파크에서 호주오픈 테니스가 열려요.",
-  "stay": "리츠칼튼 멜버른: 2023년 3월 문을 연 257실 호텔로, 80층 타워의 65층 이상에 객실이 있고 80층 스카이 로비와 28도로 데운 인피니티 풀에서 도심을 내려다봐요.",
-  "getThere": "KE409편이 수·금·일 오전 8시 인천을 떠나 같은 날 저녁 8시 30분 멜버른에 도착해요(약 10시간 30분).",
-  "bestTime": "12월 하순~3월 초",
-  "source": "대한항공",
-  "url": "https://www.koreanair.com/contents/promotion/list/2026/mel2026",
-  "photo": "https://images.unsplash.com/photo-1516783213219-b88f460e30a4",
-  "photoCredit": "Nate Watson · Unsplash",
-  "photoPage": "https://unsplash.com/photos/NOxhXpk43hQ"
  }
 ]

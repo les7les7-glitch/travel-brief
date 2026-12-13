@@ -493,23 +493,6 @@
   "added": "2026-12-08"
  },
  {
-  "id": "marriott-upgrade-list-beta-2026-11",
-  "section": "promo",
-  "program": "메리어트 본보이",
-  "title": "본보이 앱, 업그레이드 대기 순번 시범 공개",
-  "summary": "메리어트가 3분기 실적 발표에서 본보이 앱에 무료 업그레이드 대기 순번과 맞는 빈 객실 수 예상치를 보여주는 기능을 베타로 시험 중이라고 밝혔어요.",
-  "tip": "",
-  "source": "Travel Market Report",
-  "url": "https://www.travelmarketreport.com/hotels-resorts/articles/marriott-testing-airline-style-upgrade-list-in-bonvoy-app",
-  "date": "2026-11-03",
-  "dateLabel": "11월 3일",
-  "due": "",
-  "dueLabel": "",
-  "dueKind": "",
-  "priority": 2,
-  "added": "2026-11-23"
- },
- {
   "id": "sq-first-silverkris-lounge-table-service-2026-11",
   "section": "air",
   "program": "싱가포르항공",
@@ -646,20 +629,20 @@
   "added": "2026-12-12"
  },
  {
-  "id": "etihad-first-class-expansion-2026-12",
-  "section": "air",
-  "program": "에티하드항공",
-  "title": "에티하드, 프리미엄 이코노미 대신 퍼스트 확대",
-  "summary": "에티하드는 프리미엄 이코노미를 도입하지 않고, 2035년까지 하루 약 800석 규모로 퍼스트를 늘린다고 밝혔어요. 비즈니스 앞줄을 키운 새 퍼스트가 A321LR에 2석, A330neo에 4석 들어가 2027년 9월부터 운항할 예정이에요.",
-  "tip": "",
-  "source": "Executive Traveller",
-  "url": "https://www.executivetraveller.com/news/etihad-first-class-premium-economy",
-  "date": "2026-12-11",
-  "dateLabel": "12월 11일",
-  "due": "",
-  "dueLabel": "",
-  "dueKind": "",
-  "priority": 3,
-  "added": "2026-12-12"
+  "id": "ke-skypass-outage-2026-12-17",
+  "section": "promo",
+  "program": "대한항공 스카이패스",
+  "title": "12월 17일 0~10시, 마일리지 서비스 일시 중단",
+  "summary": "아시아나 통합 작업으로 12월 17일 0시부터 10시까지 대한항공 홈페이지에서 보너스 항공권 예약·업그레이드, 마일리지 조회, 보너스 항공권 환불 등이 멈춰요. 아시아나 발권 항공권 환불은 0~2시에 중단돼요.",
+  "tip": "보너스 발권이나 환불은 16일 밤까지 끝내고, 공항 혜택용 모바일 회원카드를 미리 저장해 두세요.",
+  "source": "대한항공",
+  "url": "https://www.koreanair.com/contents/footer/customer-support/notice/2026/2612-website-service",
+  "date": "",
+  "dateLabel": "",
+  "due": "2026-12-17",
+  "dueLabel": "12월 17일 0~10시 중단",
+  "dueKind": "event",
+  "priority": 1,
+  "added": "2026-12-13"
  }
 ]
