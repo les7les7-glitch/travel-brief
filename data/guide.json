@@ -3121,7 +3121,7 @@
   "walk": "",
   "source": "Kempinski",
   "url": "https://www.kempinski.com/en/the-apurva-kempinski-bali/restaurants-bars/koral-restaurant",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-14"
  },
  {
   "id": "bali-eat-2",
@@ -3143,7 +3143,7 @@
   "walk": "",
   "source": "Asia's 50 Best Restaurants",
   "url": "https://www.the50.com/restaurants/best-in-asia/the-list/Locavore-NXT.html",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-14"
  },
  {
   "id": "bali-eat-3",
@@ -3165,7 +3165,7 @@
   "walk": "",
   "source": "Mozaic",
   "url": "https://www.mozaic-bali.com/",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-14"
  },
  {
   "id": "bali-eat-4",
@@ -3187,7 +3187,7 @@
   "walk": "",
   "source": "Wanderluxe",
   "url": "https://wanderluxe.theluxenomad.com/best-seafood-restaurants-jimbaran/",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-14"
  },
  {
   "id": "bali-eat-5",
@@ -3209,7 +3209,7 @@
   "walk": "",
   "source": "What's New Indonesia",
   "url": "https://whatsnewindonesia.com/ultimate-guide/bali/food-and-drink/tracking-down-best-babi-guling-suckling-pig-bali",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-14"
  },
  {
   "id": "bali-eat-6",
@@ -3231,7 +3231,7 @@
   "walk": "",
   "source": "Honeycombers Bali",
   "url": "https://thehoneycombers.com/bali/best-restaurants-in-bali/",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-14"
  },
  {
   "id": "bali-eat-7",
@@ -3248,12 +3248,12 @@
   "mode": "",
   "category": "바",
   "price": 3,
-  "priceText": "비투숙객 최소 이용 금액 1인 IDR 350,000부터(세금·봉사료 별도)",
-  "tip": "16:00~24:00 운영하고 비투숙객은 TableCheck로 예약해요. 민소매와 서프 반바지 차림은 입장할 수 없어요.",
+  "priceText": "비투숙객 디너 테이블 최소 이용 금액 1인 IDR 550,000부터(세금·봉사료 별도)",
+  "tip": "16:00~24:00 운영하고 비투숙객은 AYANA 예약 페이지로 미리 예약해요. 민소매와 서프 반바지 차림은 입장할 수 없어요.",
   "walk": "",
   "source": "AYANA",
   "url": "https://www.ayana.com/bali/dining/rock-bar/",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-14"
  },
  {
   "id": "bali-eat-8",
@@ -3275,7 +3275,7 @@
   "walk": "",
   "source": "Honeycombers Bali",
   "url": "https://thehoneycombers.com/bali/best-cafes-in-ubud/",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-14"
  },
  {
   "id": "bali-near-1",
