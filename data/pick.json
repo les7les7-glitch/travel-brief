@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-17-auckland",
+  "date": "2026-12-17",
+  "dateLabel": "12월 17일",
+  "place": "오클랜드, 뉴질랜드",
+  "headline": "서울이 꽁꽁 얼 때 한여름 요트 항구로",
+  "why": "12~2월은 남반구 한여름이라 서울이 가장 추울 때 반팔로 항구 산책과 섬 페리 여행을 즐길 수 있어요.",
+  "stay": "파크 하얏트 오클랜드: 윈야드 쿼터 물가에 2020년 문을 연 195실(스위트 23실) 호텔로, 7층 높이 로비 아트리움과 요트 정박지를 내려다보는 25m 인피니티 풀이 돋보여요. 일반 객실도 47㎡ 이상이고 하버 쪽 방에선 스카이 타워가 보여요.",
+  "getThere": "인천–오클랜드는 대한항공이 매일 직항으로 약 11시간 30분 걸리고, 프레스티지석 마일리지 발권도 노려볼 만해요.",
+  "bestTime": "12월~3월",
+  "source": "Qantas Travel Insider",
+  "url": "https://qantas.com/travelinsider/en/explore/south-pacific/new-zealand/auckland/park-hyatt-auckland-hotel-review.html",
+  "photo": "https://images.unsplash.com/photo-1695633439545-f61000b336e6",
+  "photoCredit": "Ivan Sanford · Unsplash",
+  "photoPage": "https://unsplash.com/photos/a-view-of-a-city-skyline-at-sunset-5j0JLUYSrfM"
+ },
+ {
   "id": "2026-12-16-sanya",
   "date": "2026-12-16",
   "dateLabel": "12월 16일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1613672803979-a6edfc5a179b",
   "photoCredit": "Anantachai Saothong · Unsplash",
   "photoPage": "https://unsplash.com/photos/wat-arun-temple-in-bangkok-0DKDTSFBXc8"
- },
- {
-  "id": "2026-11-17-paris",
-  "date": "2026-11-17",
-  "dateLabel": "11월 17일",
-  "place": "파리, 프랑스",
-  "headline": "샹젤리제 불빛 아래 연말 파리",
-  "why": "샹젤리제에 크리스마스 조명이 켜져 오후 5시부터 새벽 1시까지 한 시간에 네 번 빛 공연이 열려요. 12월 24·25일엔 빨강·초록 조명, 31일엔 개선문 쪽으로 새 6분짜리 새해 쇼가 더해져요.",
-  "stay": "슈발 블랑 파리: 2021년 9월 사마리텐 백화점 건물에 문을 연 72실(스위트 46실) 호텔로, 피터 마리노가 실내를 꾸몄어요. 센강과 퐁뇌프가 보이는 테라스, 7층 루프톱 브라스리, 30m 수영장이 있는 디올 스파가 대표 공간이에요.",
-  "getThere": "인천–파리 샤를드골 직항으로 약 14시간 걸려요.",
-  "bestTime": "11월 하순~1월 초",
-  "source": "Country & Town House",
-  "url": "https://www.countryandtownhouse.com/travel/cheval-blanc-paris/",
-  "photo": "https://images.unsplash.com/photo-1492136344046-866c85e0bf04",
-  "photoCredit": "Jad Limcaco · Unsplash",
-  "photoPage": "https://unsplash.com/photos/eiffel-tower-paris-NT1mJPgni6A"
  }
 ]
