@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-18-cebu",
+  "date": "2026-12-18",
+  "dateLabel": "12월 18일",
+  "place": "세부, 필리핀",
+  "headline": "건기 시작, 시눌룩 축제 맞춰 막탄 해변으로",
+  "why": "1~3월은 세부가 가장 맑고 따뜻한 시기(낮 30도 안팎)이고, 1월 17일(일)에는 세부시 최대 축제 시눌룩 그랜드 퍼레이드가 열려요.",
+  "stay": "쉐라톤 세부 막탄 리조트: 2022년 9월 막탄섬 하얀 모래 해변에 문을 연 261실 리조트로, 대부분 객실이 바다를 향해요.",
+  "getThere": "인천–세부 직항으로 약 4시간 45분이고, 대한항공 프레스티지석도 다녀요.",
+  "bestTime": "1월~3월",
+  "source": "SunStar Cebu",
+  "url": "https://www.sunstar.com.ph/cebu/local-news/sheraton-cebu-mactan-new-tropical-sanctuary-in-cebu",
+  "photo": "https://images.unsplash.com/photo-1495162048225-6b3b37b8a69e",
+  "photoCredit": "Ken Suarez · Unsplash",
+  "photoPage": "https://unsplash.com/photos/aerial-photography-of-several-white-boats-near-island-oO7d1Q9mJZQ"
+ },
+ {
   "id": "2026-12-17-auckland",
   "date": "2026-12-17",
   "dateLabel": "12월 17일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1544531846-873b4e5cdc1a",
   "photoCredit": "HUANG JUNSHENG · Unsplash",
   "photoPage": "https://unsplash.com/photos/body-of-water-and-building-EzxJPKyDKfc"
- },
- {
-  "id": "2026-11-18-bangkok",
-  "date": "2026-11-18",
-  "dateLabel": "11월 18일",
-  "place": "방콕, 태국",
-  "headline": "러이끄라통 불빛 속 새 페어몬트 방콕",
-  "why": "방콕시가 11월 17~29일 왓사껫과 라마 8세 다리 등 5곳에서 러이끄라통 행사를 열고, 23~25일 저녁엔 마하깐 요새에서 물 위 대형 끄라통과 전통 공연이 펼쳐져요. 11월부터는 덥지 않은 건기라 걷기에도 좋아요.",
-  "stay": "페어몬트 방콕 수쿰빗: 수쿰빗 한복판에 474실로 새로 문을 연 페어몬트의 태국 첫 호텔이에요. 라차프륵 꽃 모양 크리스털 샹들리에 로비와 카바레 공연을 하는 지하 서퍼클럽 위글룸이 있고, 32~33층 루프톱 레스토랑 2곳이 12월에 열어요.",
-  "getThere": "인천–방콕 수완나품 직항으로 약 6시간 걸려요.",
-  "bestTime": "11월 하순~2월",
-  "source": "Business Traveller",
-  "url": "https://www.businesstraveller.com/news/fairmont-bangkok-sukhumvit-opens/",
-  "photo": "https://images.unsplash.com/photo-1613672803979-a6edfc5a179b",
-  "photoCredit": "Anantachai Saothong · Unsplash",
-  "photoPage": "https://unsplash.com/photos/wat-arun-temple-in-bangkok-0DKDTSFBXc8"
  }
 ]
