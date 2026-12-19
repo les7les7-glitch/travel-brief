@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-19-taipei",
+  "date": "2026-12-19",
+  "dateLabel": "12월 19일",
+  "place": "타이베이, 대만",
+  "headline": "101 새해 불꽃을 신이구 새 호텔에서",
+  "why": "1월 1일 0시 타이베이 101 새해 불꽃이 열리고, 시청 광장 카운트다운 행사도 함께 진행돼요. 12월~1월은 선선해 도시 산책하기 좋아요.",
+  "stay": "인터컨티넨탈 타이베이: 2026년 10월 신이구 타이베이 돔 단지에 문을 연 347실 호텔로, 일부 객실에서 타이베이 101이 보여요. 실내 수영장과 클럽 인터컨티넨탈 라운지가 있고, 1월부터 대시보드의 IHG 겨울 프로모션(두 번째 숙박부터 기본 포인트 2배)도 적용돼요.",
+  "getThere": "인천–타오위안 직항으로 약 3시간이고, 여러 항공사가 매일 다녀요.",
+  "bestTime": "12월 말~1월, 10~11월",
+  "source": "Hotel Online",
+  "url": "https://www.hotel-online.com/news/intercontinental-taipei-opens-in-taiwans-xinyi-district-with-347-guestrooms",
+  "photo": "https://images.unsplash.com/photo-1470004914212-05527e49370b",
+  "photoCredit": "Thomas Tucker · Unsplash",
+  "photoPage": "https://unsplash.com/photos/taipei-101-skyscraper-in-taipei-au3CYbd7vCU"
+ },
+ {
   "id": "2026-12-18-cebu",
   "date": "2026-12-18",
   "dateLabel": "12월 18일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1782641246639-de594a187a03",
   "photoCredit": "Joss Woodhead · Unsplash",
   "photoPage": "https://unsplash.com/photos/osaka-castle-rises-above-a-serene-pond-and-green-trees-yj47GYk1g3o"
- },
- {
-  "id": "2026-11-19-guam",
-  "date": "2026-11-19",
-  "dateLabel": "11월 19일",
-  "place": "괌, 미국",
-  "headline": "건기 문턱의 괌, 언덕 위 츠바키 타워",
-  "why": "괌은 12월에 우기가 끝나가고 1~5월이 비가 가장 적은 건기라, 연말부터 맑은 바다를 기대하기 좋아요. 4시간 남짓 비행이라 짧은 휴가에도 부담이 없어요.",
-  "stay": "더 츠바키 타워: 2020년 7월 투몬만에서 가장 높은 언덕에 문을 연 27층 타워로, 340개 객실과 스위트가 모두 바다를 향해요. 30m 인피니티 풀과 넓은 기본 객실이 강점이에요.",
-  "getThere": "인천–괌 직항으로 약 4시간 20분 걸려요.",
-  "bestTime": "12월 말~5월",
-  "source": "Pacific Island Times",
-  "url": "https://www.pacificislandtimes.com/post/2020/07/02/the-tsubaki-tower-offical-opens",
-  "photo": "https://images.unsplash.com/photo-1544531846-873b4e5cdc1a",
-  "photoCredit": "HUANG JUNSHENG · Unsplash",
-  "photoPage": "https://unsplash.com/photos/body-of-water-and-building-EzxJPKyDKfc"
  }
 ]
