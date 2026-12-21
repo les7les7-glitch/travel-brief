@@ -2153,7 +2153,7 @@
   "walk": "",
   "source": "MICHELIN Guide",
   "url": "https://guide.michelin.com/en/da-nang-region/da-nang/restaurant/la-maison-1888",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-21"
  },
  {
   "id": "danang-eat-2",
@@ -2175,7 +2175,7 @@
   "walk": "",
   "source": "MICHELIN Guide",
   "url": "https://guide.michelin.com/en/da-nang-region/da-nang/restaurant/nen-danang",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-21"
  },
  {
   "id": "danang-eat-3",
@@ -2197,7 +2197,7 @@
   "walk": "",
   "source": "MICHELIN Guide",
   "url": "https://guide.michelin.com/en/da-nang-region/da-nang/restaurant/mi-quang-1a",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-21"
  },
  {
   "id": "danang-eat-4",
@@ -2219,7 +2219,7 @@
   "walk": "",
   "source": "MICHELIN Guide",
   "url": "https://guide.michelin.com/en/da-nang-region/da-nang/restaurant/banh-xeo-ba-duong",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-21"
  },
  {
   "id": "danang-eat-5",
@@ -2241,7 +2241,7 @@
   "walk": "",
   "source": "MICHELIN Guide",
   "url": "https://guide.michelin.com/en/da-nang-region/da-nang/restaurant/be-ni-2",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-21"
  },
  {
   "id": "danang-eat-6",
@@ -2258,12 +2258,12 @@
   "mode": "",
   "category": "현지 맛집",
   "price": 2,
-  "priceText": "",
-  "tip": "저녁 시간대엔 미리 예약하는 게 좋아요.",
+  "priceText": "까오러우 ₫95,000~130,000",
+  "tip": "저녁 피크(18:30~20:30)엔 1~3일 전 전화나 웹사이트로 예약하거나 18시 전에 가는 게 좋아요.",
   "walk": "",
-  "source": "Local Vietnam",
-  "url": "https://localvietnam.com/quang-nam/hoi-an/hoi-an-food-restaurants-guide/",
-  "asOf": "2026-10-18"
+  "source": "Vietnam Tourism",
+  "url": "https://www.vietnamtourism.com/en/morning-glory-restaurant-in-hoi-an-what-to-order-prices",
+  "asOf": "2026-12-21"
  },
  {
   "id": "danang-eat-7",
@@ -2285,7 +2285,7 @@
   "walk": "",
   "source": "인터컨티넨탈 다낭 공식 사이트",
   "url": "https://danang.intercontinental.com/dining/the-l_o_n_g-bar/",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-21"
  },
  {
   "id": "danang-eat-8",
@@ -2307,7 +2307,7 @@
   "walk": "",
   "source": "리칭 아웃 베트남 공식 사이트",
   "url": "https://reachingoutvietnam.com/teahouse/",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-21"
  },
  {
   "id": "danang-near-1",

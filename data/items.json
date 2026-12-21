@@ -1,22 +1,5 @@
 [
  {
-  "id": "bonvoy-escapes-20-2026-12-20",
-  "section": "promo",
-  "program": "메리어트 본보이",
-  "title": "메리어트 에스케이프 20% 할인, 오늘 예약 마감",
-  "summary": "12월 25일~1월 10일 주말(목~일) 숙박을 회원 20%, 비회원 15% 할인해요. 미주·유럽·중동·아프리카 참여 호텔 대상이고 중화권은 빠지며, 도착 5일 전까지 선결제·환불 불가 조건이에요.",
-  "tip": "리츠칼튼·세인트 레지스·에디션은 제외라, 연말연초에 일반 브랜드를 쓸 때만 요금을 비교해 보세요.",
-  "source": "LoyaltyTip",
-  "url": "https://www.loyaltytip.com/news/marriott-escapes-20-off-dec25-jan10-2026/",
-  "date": "2026-12-17",
-  "dateLabel": "12월 17일",
-  "due": "2026-12-20",
-  "dueLabel": "12월 20일 예약 마감",
-  "dueKind": "deadline",
-  "priority": 3,
-  "added": "2026-12-20"
- },
- {
   "id": "klm-a350-business-bookable-2026-12",
   "section": "air",
   "program": "KLM",
@@ -219,23 +202,6 @@
   "dueKind": "",
   "priority": 2,
   "added": "2026-12-10"
- },
- {
-  "id": "langham-custom-house-bangkok-2026-12",
-  "section": "hotel",
-  "program": "랭엄 호텔",
-  "title": "랭엄 커스텀 하우스 방콕, 12월 20일 개장",
-  "summary": "1888년 차오프라야 강변에 지은 옛 세관 건물을 복원한 랭엄의 태국 첫 호텔로, 새 객실동에 객실 60개와 스위트 15개를 갖췄어요. 홍콩 미쉐린 3스타 탕코트의 방콕 지점, 20m 야외 수영장, 츄안 스파가 들어서고 요금은 1박 660달러부터예요.",
-  "tip": "75실 규모라 대형 리조트 같은 활기는 덜하니, 방콕 일정 중 하루를 강변 헤리티지 호텔로 바꿔 보는 정도로 생각해 보세요.",
-  "source": "AFAR",
-  "url": "https://www.afar.com/hotels/the-langham-custom-house-bangkok-is-now-accepting-reservations",
-  "date": "2026-08-14",
-  "dateLabel": "8월 14일",
-  "due": "2026-12-20",
-  "dueLabel": "12월 20일 개장",
-  "dueKind": "event",
-  "priority": 2,
-  "added": "2026-11-11"
  },
  {
   "id": "flying-blue-buy-miles-80-2026-12",
@@ -661,5 +627,22 @@
   "dueKind": "",
   "priority": 2,
   "added": "2026-12-16"
+ },
+ {
+  "id": "etihad-first-class-focus-2026-12",
+  "section": "air",
+  "program": "에티하드 항공",
+  "title": "에티하드, 프리미엄 이코노미 대신 퍼스트에 투자",
+  "summary": "안토노알두 네베스 CEO가 프리미엄 이코노미는 들이지 않고 퍼스트에 투자하겠다고 밝혔어요. A321LR엔 2석, 2027년 9월 운항을 시작할 A330neo엔 4석의 앞줄 확장 스위트를 퍼스트로 두고, 2035년까지 하루 약 800석의 퍼스트를 띄우는 게 목표예요.",
+  "tip": "새 소형기 퍼스트는 비즈니스 스위트를 키운 형태라 A380 퍼스트 아파트먼트와는 급이 달라요.",
+  "source": "Executive Traveller",
+  "url": "https://www.executivetraveller.com/news/etihad-first-class-premium-economy",
+  "date": "2026-12-11",
+  "dateLabel": "12월 11일",
+  "due": "",
+  "dueLabel": "",
+  "dueKind": "",
+  "priority": 3,
+  "added": "2026-12-21"
  }
 ]
