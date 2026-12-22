@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-22-macau",
+  "date": "2026-12-22",
+  "dateLabel": "12월 22일",
+  "place": "마카오",
+  "headline": "건조한 겨울 마카오, 올스위트 래플스로",
+  "why": "10~3월은 비가 적고 선선해 코타이와 구시가를 오가기 좋은 때예요. 2027년 설 연휴는 2월 6일부터인데, 올해 설에는 마카오 관광청이 마카오 타워 앞 바다에서 드론 3,888대와 불꽃을 띄우는 쇼를 세 번 열었어요.",
+  "stay": "래플스 앳 갤럭시 마카오: 2023년 코타이 갤럭시 마카오 단지에 문을 연 약 450개 스위트 규모의 세계 최대 올스위트 래플스예요. 스위트는 78~228㎡이고 6층에 카바나를 둔 40m 인피니티 풀, 버틀러 서비스가 있어요.",
+  "getThere": "대한항공이 인천–마카오를 매일 1회(KE2015, 10시 40분 출발) 직항으로 다니고 약 4시간 걸려요.",
+  "bestTime": "12월~2월",
+  "source": "Galaxy Macau",
+  "url": "https://www.galaxymacau.com/hotels/raffles-galaxy-macau/",
+  "photo": "https://images.unsplash.com/photo-1555331446-0ff637678740",
+  "photoCredit": "Vernon Raineil Cenzon · Unsplash",
+  "photoPage": "https://unsplash.com/photos/skyline-sky-view-I0fnFdtE9zc"
+ },
+ {
   "id": "2026-12-21-marrakech",
   "date": "2026-12-21",
   "dateLabel": "12월 21일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1749352133990-67bf2a652149",
   "photoCredit": "Helmi Tan · Unsplash",
   "photoPage": "https://unsplash.com/photos/aEvsvyiG3ro"
- },
- {
-  "id": "2026-11-22-vienna",
-  "date": "2026-11-22",
-  "dateLabel": "11월 22일",
-  "place": "비엔나, 오스트리아",
-  "headline": "크리스마스 마켓 켜진 비엔나, 옛 은행 호텔",
-  "why": "시청 앞 크리스마스 마켓이 11월 13일~12월 26일, 쇤브룬 궁전 마켓이 1월 6일까지 열려 지금부터 연말까지가 가장 반짝이는 때예요.",
-  "stay": "로즈우드 비엔나: 페터스플라츠의 19세기 은행 건물을 바꾼 104실 호텔로 슈테판 대성당과 몇 블록 거리예요. 꼭대기 브라세리·바 '노이에 호하이트'의 테라스에서 구시가 지붕이 내려다보여요.",
-  "getThere": "대한항공이 인천–빈 직항을 주 4회 운항하고 약 13시간 걸려요.",
-  "bestTime": "11월 중순~12월 하순",
-  "source": "wien.info",
-  "url": "https://www.wien.info/en/shopping-wining-dining/markets/christmas-markets-342664",
-  "photo": "https://images.unsplash.com/photo-1665242127968-38e2406be0e7",
-  "photoCredit": "Christian Lendl · Unsplash",
-  "photoPage": "https://unsplash.com/photos/a-city-with-a-river-running-through-it-pw-Q-PRF-VU"
  }
 ]
