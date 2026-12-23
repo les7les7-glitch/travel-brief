@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-23-okinawa",
+  "date": "2026-12-23",
+  "dateLabel": "12월 23일",
+  "place": "오키나와, 일본",
+  "headline": "1월에 먼저 피는 벚꽃, 오키나와 할레쿨라니로",
+  "why": "오키나와 벚꽃은 도쿄보다 두 달 이상 이른 1월부터 피고, 모토부 야에다케 벚꽃 축제가 1월 하순부터 2월 초까지 열려요. 나고 벚꽃 축제도 1월 마지막 주말에 열려요.",
+  "stay": "할레쿨라니 오키나와: 2019년 7월 온나 해안 약 1.6km를 따라 문을 연 360실 리조트로, 수영장 5개 가운데 대표인 오키드 풀과 선셋 바 스펙트라가 볼거리예요. 빌라 5채엔 전용 온수 풀과 천연 온천탕이 있어요.",
+  "getThere": "인천–나하 직항으로 약 2시간 30분 걸리고, 공항에서 리조트까지 차로 약 75분이에요.",
+  "bestTime": "1월 하순~2월 초",
+  "source": "JAL Japan Travel",
+  "url": "https://jal.japantravel.com/okinawa/motobu-yaedake-cherry-blossom-festival-2027/69484",
+  "photo": "https://images.unsplash.com/photo-1573044010623-6fbaf83044e0",
+  "photoCredit": "Zion C · Unsplash",
+  "photoPage": "https://unsplash.com/photos/rock-formations-PAm1uP9hLI0"
+ },
+ {
   "id": "2026-12-22-macau",
   "date": "2026-12-22",
   "dateLabel": "12월 22일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1693282814784-649be45a459b",
   "photoCredit": "Vivu Vietnam · Unsplash",
   "photoPage": "https://unsplash.com/photos/a-beach-with-palm-trees-and-a-boat-in-the-water-IVJVh1v1PVs"
- },
- {
-  "id": "2026-11-23-hakone",
-  "date": "2026-11-23",
-  "dateLabel": "11월 23일",
-  "place": "하코네, 일본",
-  "headline": "하코네 새 온천 리조트가 12월 15일 열려요",
-  "why": "미쓰이 부동산의 최상급 브랜드가 12월 15일 고와쿠다니에 새 리조트를 열어요. 메리어트 럭셔리 컬렉션에 속해 본보이 숙박으로도 이용할 수 있고, 추운 겨울이라 노천 온천을 즐기기 좋아요.",
-  "stay": "호텔 더 미쓰이 하코네: 후지하코네이즈 국립공원 안 약 14헥타르 부지에 126실로 문을 열고, 모든 객실에 자체 원천 온천과 발코니나 테라스가 있어요. 48㎡ 디럭스부터 200㎡가 넘는 스위트·시그니처 빌라까지 갖췄어요.",
-  "getThere": "인천–하네다 직항 약 2시간 뒤 전철로 약 2시간 더 가요.",
-  "bestTime": "12월 중순~2월",
-  "source": "TRAVEL VOICE",
-  "url": "https://www.travelvoice.jp/20260713-160161",
-  "photo": "https://images.unsplash.com/photo-1749352133990-67bf2a652149",
-  "photoCredit": "Helmi Tan · Unsplash",
-  "photoPage": "https://unsplash.com/photos/aEvsvyiG3ro"
  }
 ]
