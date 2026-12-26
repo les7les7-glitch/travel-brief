@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-26-guam",
+  "date": "2026-12-26",
+  "dateLabel": "12월 26일",
+  "place": "괌, 미국",
+  "headline": "건기 들어선 괌, 투몬만 언덕 위 츠바키 타워",
+  "why": "괌은 1~5월이 건기라 서울이 가장 추운 1~2월에 수온 28도 안팎의 바다를 즐기기 좋아요. 1월엔 짧은 소나기가 잦은 편이지만 열대 폭풍 영향은 드물어요.",
+  "stay": "더 츠바키 타워: 2020년 7월 투몬만에서 가장 높은 지점에 문을 연 27층 호텔로, 객실·스위트 340개가 모두 바다를 향해요. 인피니티 풀과 스카이 웨딩 채플, 레스토랑 2곳·바 3곳이 있고 건 비치까지 걸어갈 수 있어요.",
+  "getThere": "인천–괌은 직항으로 약 4시간 20분이면 닿아요.",
+  "bestTime": "1월~5월 건기",
+  "source": "Pacific Island Times",
+  "url": "https://www.pacificislandtimes.com/amp/2020/07/02/the-tsubaki-tower-offical-opens",
+  "photo": "https://images.unsplash.com/photo-1544531846-873b4e5cdc1a",
+  "photoCredit": "HUANG JUNSHENG · Unsplash",
+  "photoPage": "https://unsplash.com/photos/body-of-water-and-building-EzxJPKyDKfc"
+ },
+ {
   "id": "2026-12-25-phuquoc",
   "date": "2026-12-25",
   "dateLabel": "12월 25일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1614784817383-b6d056a1a07b",
   "photoCredit": "Renato Muolo · Unsplash",
   "photoPage": "https://unsplash.com/photos/body-of-water-near-snow-covered-mountain-during-daytime-_6QrtnCWW2I"
- },
- {
-  "id": "2026-11-26-tokyo",
-  "date": "2026-11-26",
-  "dateLabel": "11월 26일",
-  "place": "도쿄, 일본",
-  "headline": "샴페인 골드 가로수 아래 도쿄 겨울 밤",
-  "why": "마루노우치 나카도리 약 1.2km 가로수에 샴페인 골드 조명이 2027년 2월 14일까지 무료로 켜지고, 11월 27일~12월 25일에는 도쿄역과 황궁 외원 사이 교코도리까지 불이 이어져요.",
-  "stay": "불가리 호텔 도쿄: 2023년 도쿄역 옆 도쿄 미드타운 야에스 40~45층에 98실로 문을 열었고, 25m 수영장과 트리트먼트룸 9개짜리 스파, 45층 루프 테라스를 갖췄어요. 2026년 '세계 50 베스트 호텔'에서 24위에 올랐어요.",
-  "getThere": "인천–하네다 직항으로 약 2시간 20분 걸리고, 호텔이 도쿄역 바로 옆이라 마루노우치 조명 거리까지 걸어갈 수 있어요.",
-  "bestTime": "11월 하순~12월",
-  "source": "The World's 50 Best Hotels",
-  "url": "https://www.the50.com/hotels/best-in-the-world/the-list/bulgari-tokyo.html",
-  "photo": "https://images.unsplash.com/photo-1513407030348-c983a97b98d8",
-  "photoCredit": "Louie Martinez · Unsplash",
-  "photoPage": "https://unsplash.com/photos/tokyo-tower-illuminated-at-dusk-with-city-skyline-IocJwyqRv3M"
  }
 ]
