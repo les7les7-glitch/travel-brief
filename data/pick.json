@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-27-tokyo",
+  "date": "2026-12-27",
+  "dateLabel": "12월 27일",
+  "place": "도쿄, 일본",
+  "headline": "맑은 겨울 도쿄, 도쿄타워 앞 에디션으로",
+  "why": "도쿄의 겨울은 건조하고 맑은 날이 많아 고층 전망과 야경을 즐기기 좋아요. 본보이 개인 맞춤 오퍼를 받았다면 1월 31일까지 숙박이 대상이에요.",
+  "stay": "더 도쿄 에디션 도라노몬: 구마 겐고가 실내를 맡은 206실(스위트 22실) 호텔로, 31층 로비는 나무 루버 보와 식물로 채운 2층 높이 아트리움이에요.",
+  "getThere": "인천·김포에서 하네다·나리타 직항이 하루 여러 편 있고 약 2시간 20분 걸려요.",
+  "bestTime": "12월~2월(맑은 겨울)",
+  "source": "Dezeen",
+  "url": "https://www.dezeen.com/2022/12/07/kengo-kuma-tokyo-edition-toranomon-hotel/amp/",
+  "photo": "https://images.unsplash.com/photo-1754379446407-215d8afdd1ff",
+  "photoCredit": "fan yang · Unsplash",
+  "photoPage": "https://unsplash.com/photos/tokyo-tower-stands-among-city-skyscrapers-E86nLQqdsjc"
+ },
+ {
   "id": "2026-12-26-guam",
   "date": "2026-12-26",
   "dateLabel": "12월 26일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1620015092538-e33c665fc181",
   "photoCredit": "Manson · Unsplash",
   "photoPage": "https://unsplash.com/photos/hong-kong-skyline-across-victoria-harbour-4vf1KEkD7Gc"
- },
- {
-  "id": "2026-11-27-st-moritz",
-  "date": "2026-11-27",
-  "dateLabel": "11월 27일",
-  "place": "생모리츠, 스위스",
-  "headline": "설산 위 그랜드 호텔, 생모리츠 겨울 개막",
-  "why": "코르빌리아 스키장이 11월 27일 시즌권자 대상 조기 개장으로 겨울을 열었고, 12월 18~20일엔 같은 산 살라스트라인스에서 여자 알파인 스키 월드컵이 열려요.",
-  "stay": "배드럿 팰리스 호텔: 2026/27 겨울 시즌을 12월 3일~3월 30일 운영하고, 객실 163개(스위트 47개)에 2025년 안토니오 치테리오가 설계한 세를라스 윙과 2024년 새 야외 수영장을 더했어요.",
-  "getThere": "대한항공 인천–취리히 직항(약 13시간 20분, 1월 출발 프레스티지 왕복 616만 8천 원부터)을 타고 취리히에서 기차로 약 3시간 30분 가요.",
-  "bestTime": "12월~3월",
-  "source": "Badrutt's Palace Hotel",
-  "url": "https://badruttspalace.com/media/eu4g2j0a/badrutts-palace-hotel-press-kit-2026.pdf",
-  "photo": "https://images.unsplash.com/photo-1614784817383-b6d056a1a07b",
-  "photoCredit": "Renato Muolo · Unsplash",
-  "photoPage": "https://unsplash.com/photos/body-of-water-near-snow-covered-mountain-during-daytime-_6QrtnCWW2I"
  }
 ]
