@@ -1,20 +1,20 @@
 [
  {
-  "id": "etihad-a321lr-high-density-2027-03",
-  "section": "air",
-  "program": "에티하드 항공",
-  "title": "에티하드, 퍼스트 2석 단 고밀도 A321LR 3월 투입",
-  "summary": "지금 A321LR(퍼스트 2·비즈니스 14·이코노미 144석)과 달리 새 배열은 퍼스트 2·비즈니스 6·이코노미 186석으로 194석이에요. 퍼스트와 비즈니스 모두 리버스 헤링본 좌석이고, 2027년 3월 하순부터 아부다비–인도 노선(벵갈루루·델리·하이데라바드·뭄바이)에 들어가요.",
-  "tip": "협동체 퍼스트는 사실상 넓은 비즈니스석에 가까우니, 마일로 퍼스트를 끊을 땐 장거리 광동체편을 고르세요.",
-  "source": "One Mile at a Time",
-  "url": "https://onemileatatime.com/news/etihad-high-density-airbus-a321lr/",
-  "date": "2026-12-21",
-  "dateLabel": "12월 21일",
-  "due": "",
-  "dueLabel": "",
-  "dueKind": "",
-  "priority": 3,
-  "added": "2026-12-27"
+  "id": "ihg-ana-partnership-2027-01",
+  "section": "promo",
+  "program": "IHG 원 리워즈",
+  "title": "IHG·ANA 제휴, 계정 연동만 해도 엘리트 숙박 5박",
+  "summary": "일본 밖 거주자가 일본 외 출발 ANA편을 타면 1마일당 IHG 1포인트도 쌓여요.",
+  "tip": "일본 밖 거주 일반회원은 신청이 한도에 차면 그해 지급이 멈출 수 있으니, 1월 19일 연동이 열리면 바로 신청하세요.",
+  "source": "Head for Points",
+  "url": "https://www.headforpoints.com/2026/12/27/5-free-elite-night-credits-in-ihg-one-rewards-from-ana/",
+  "date": "2026-12-27",
+  "dateLabel": "12월 27일",
+  "due": "2027-01-19",
+  "dueLabel": "1월 19일 연동 시작",
+  "dueKind": "event",
+  "priority": 2,
+  "added": "2026-12-28"
  },
  {
   "id": "waldorf-astoria-tokyo-sydney-2027",
@@ -48,23 +48,6 @@
   "dueLabel": "",
   "dueKind": "",
   "priority": 2,
-  "added": "2026-12-26"
- },
- {
-  "id": "ba-club-china-southern-tier-points-2026-12",
-  "section": "promo",
-  "program": "영국항공 클럽(에이비오스)",
-  "title": "BA 클럽, 중국남방항공 영국–중국 직항도 등급 실적 인정",
-  "summary": "영국항공 클럽 회원은 이제 BA 공동운항편이 아니어도 영국–중국 간 중국남방항공 직항 전편에서 티어 포인트를 쌓아요. 골드·실버 회원은 중국남방 탑승 때 동반 1명과 함께 라운지도 쓸 수 있어요.",
-  "tip": "광저우–런던처럼 중국남방으로 유럽에 갈 땐 BA 클럽 번호를 넣어 에이비오스와 등급 실적을 함께 챙기세요.",
-  "source": "Head for Points",
-  "url": "https://www.headforpoints.com/2026/12/23/british-airways-china-southern-partnership-deepens/",
-  "date": "2026-12-23",
-  "dateLabel": "12월 23일",
-  "due": "",
-  "dueLabel": "",
-  "dueKind": "",
-  "priority": 3,
   "added": "2026-12-26"
  },
  {
@@ -304,23 +287,6 @@
   "dueKind": "deadline",
   "priority": 1,
   "added": "2026-11-26"
- },
- {
-  "id": "bonvoy-soft-landing-2027",
-  "section": "promo",
-  "program": "메리어트 본보이",
-  "title": "본보이 2027 등급 소프트 랜딩, 최대 한 단계만 하락",
-  "summary": "소프트 랜딩으로 받은 등급 연도도 평생 등급 연수에 들어가요.",
-  "tip": "",
-  "source": "One Mile at a Time",
-  "url": "https://onemileatatime.com/news/marriott-bonvoy-status-soft-landing/",
-  "date": "2026-11-25",
-  "dateLabel": "11월 25일",
-  "due": "",
-  "dueLabel": "",
-  "dueKind": "",
-  "priority": 1,
-  "added": "2026-11-27"
  },
  {
   "id": "park-hyatt-phu-quoc-open-2026-12",

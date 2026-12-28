@@ -6504,12 +6504,12 @@
   "mode": "",
   "category": "파인다이닝",
   "price": 4,
-  "priceText": "",
+  "priceText": "점심 코스 ¥16,500부터, 저녁 코스 ¥22,000부터(세금 포함, 서비스료 15% 별도)",
   "tip": "예약은 식당에 직접 문의해야 해요.",
   "walk": "",
-  "source": "MICHELIN Guide",
-  "url": "https://guide.michelin.com/us/en/kyoto-region/kyoto/restaurant/kikunoi-honten",
-  "asOf": "2026-10-18"
+  "source": "기쿠노이 공식 사이트",
+  "url": "https://kikunoi.jp/kikunoiweb/Honten/index",
+  "asOf": "2026-12-28"
  },
  {
   "id": "kyoto-eat-2",
@@ -6527,11 +6527,11 @@
   "category": "파인다이닝",
   "price": 4,
   "priceText": "",
-  "tip": "미쉐린 가이드 페이지의 예약 링크(omakase.in)로 예약할 수 있어요.",
+  "tip": "수요일 휴무이고, 본점은 12월 23~31일에 오세치 준비로 쉬어요. 전화나 TableCheck·Pocket Concierge·잇큐로 2인부터 예약해요.",
   "walk": "",
-  "source": "MICHELIN Guide",
-  "url": "https://guide.michelin.com/us/en/kyoto-region/kyoto/restaurant/hyotei",
-  "asOf": "2026-10-18"
+  "source": "효테이 공식 사이트",
+  "url": "https://hyotei.co.jp/",
+  "asOf": "2026-12-28"
  },
  {
   "id": "kyoto-eat-3",
@@ -6548,12 +6548,12 @@
   "mode": "",
   "category": "파인다이닝",
   "price": 3,
-  "priceText": "",
+  "priceText": "오마카세 코스 ¥25,000·¥32,000(세금 포함)",
   "tip": "일요일 휴무(토요일은 점심도 영업), TableCheck로 예약해요.",
   "walk": "",
-  "source": "MICHELIN Guide",
-  "url": "https://guide.michelin.com/us/en/kyoto-region/kyoto/restaurant/mizuno",
-  "asOf": "2026-10-18"
+  "source": "TableCheck",
+  "url": "https://www.tablecheck.com/en/mizuno-kyoto",
+  "asOf": "2026-12-28"
  },
  {
   "id": "kyoto-eat-4",
@@ -6573,9 +6573,9 @@
   "priceText": "",
   "tip": "화요일 휴무, 예약은 가게에 직접 연락해요.",
   "walk": "",
-  "source": "MICHELIN Guide",
-  "url": "https://guide.michelin.com/us/en/kyoto-region/kyoto/restaurant/izuu",
-  "asOf": "2026-10-18"
+  "source": "이즈우 공식 사이트",
+  "url": "https://izuu.jp/",
+  "asOf": "2026-12-28"
  },
  {
   "id": "kyoto-eat-5",
@@ -6595,9 +6595,9 @@
   "priceText": "",
   "tip": "현금만 받아요. 저녁 영업은 17:30~19:00로 짧고, 일요일은 점심만 해요.",
   "walk": "",
-  "source": "MICHELIN Guide",
-  "url": "https://guide.michelin.com/us/en/kyoto-region/kyoto/restaurant/gion-yorozuya",
-  "asOf": "2026-10-18"
+  "source": "타베로그",
+  "url": "https://tabelog.com/en/kyoto/A2601/A260301/26000254/dtlrvwlst/",
+  "asOf": "2026-12-28"
  },
  {
   "id": "kyoto-eat-6",
@@ -6617,9 +6617,9 @@
   "priceText": "",
   "tip": "수요일 휴무, 점심(11:30~15:00)에만 영업해요.",
   "walk": "",
-  "source": "MICHELIN Guide",
-  "url": "https://guide.michelin.com/us/en/kyoto-region/kyoto/restaurant/kyogoku-kaneyo",
-  "asOf": "2026-10-18"
+  "source": "핫페퍼 구루메",
+  "url": "https://www.hotpepper.jp/strJ000903290/",
+  "asOf": "2026-12-28"
  },
  {
   "id": "kyoto-eat-7",
@@ -6639,9 +6639,9 @@
   "priceText": "",
   "tip": "",
   "walk": "",
-  "source": "식스 센스 교토 공식 사이트",
-  "url": "https://www.sixsenses.com/en/hotels/kyoto/dining/",
-  "asOf": "2026-10-18"
+  "source": "TableCheck",
+  "url": "https://www.tablecheck.com/en/sixsenses-kyoto-nine-tails",
+  "asOf": "2026-12-28"
  },
  {
   "id": "kyoto-eat-8",
@@ -6663,7 +6663,7 @@
   "walk": "",
   "source": "카기젠 요시후사 공식 사이트",
   "url": "https://www.kagizen.co.jp/",
-  "asOf": "2026-10-18"
+  "asOf": "2026-12-28"
  },
  {
   "id": "kyoto-near-1",

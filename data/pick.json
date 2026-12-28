@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-28-stmoritz",
+  "date": "2026-12-28",
+  "dateLabel": "12월 28일",
+  "place": "생모리츠, 스위스",
+  "headline": "얼어붙은 호수 위 경마, 생모리츠 팰리스로",
+  "why": "2027년 화이트 터프가 얼어붙은 생모리츠 호수 위에서 2월 6·7·13일에 열려요. 눈 덮인 엥가딘 계곡에서 스키와 겨울 사교 시즌을 함께 즐기기 좋은 때예요.",
+  "stay": "배드럿 팰리스 호텔: 1896년 호숫가에 문을 연 궁전 호텔로, 2025년 안토니오 치테리오(ACPV)가 설계한 6층짜리 세를라스 윙을 열어 객실·스위트 25개를 더했어요. 큰 아치 창을 낸 3층 높이 로비와 마을 광장까지 잇는 스위스에서 가장 긴 호텔 에스컬레이터 터널이 볼거리예요.",
+  "getThere": "스위스항공 등 인천–취리히 직항으로 약 13시간 20분 간 뒤, 취리히에서 기차로 약 3시간 30분 더 가요.",
+  "bestTime": "1월~2월(화이트 터프 2월 6·7·13일)",
+  "source": "Hospitality Design",
+  "url": "https://hospitalitydesign.com/news/hotels-resorts/badrutts-palace-hotel-st-moritz-switzerland-expansion/",
+  "photo": "https://images.unsplash.com/photo-1614784817383-b6d056a1a07b",
+  "photoCredit": "Renato Muolo · Unsplash",
+  "photoPage": "https://unsplash.com/photos/body-of-water-near-snow-covered-mountain-during-daytime-_6QrtnCWW2I"
+ },
+ {
   "id": "2026-12-27-tokyo",
   "date": "2026-12-27",
   "dateLabel": "12월 27일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1754295560016-450d6a38f2fd",
   "photoCredit": "Max Bvp · Unsplash",
   "photoPage": "https://unsplash.com/photos/a-beautiful-beach-meets-a-green-lush-landscape-fShPggUL3LQ"
- },
- {
-  "id": "2026-11-28-hong-kong",
-  "date": "2026-11-28",
-  "dateLabel": "11월 28일",
-  "place": "홍콩",
-  "headline": "윈터페스트로 반짝이는 12월 빅토리아 하버",
-  "why": "홍콩 윈터페스트가 11월 18일~1월 5일 센트럴 스태추 스퀘어(22m 트리)와 침사추이 하버 산책로에서 열리고, 12월 31일엔 빅토리아 하버 새해 불꽃이 터져요.",
-  "stay": "로즈우드 홍콩: 2019년 3월 침사추이 빅토리아 독사이드의 65층 타워에 문을 열었고, 객실 413개(스위트 91개)에 KPF 외관·토니 치 인테리어, 아사야 풀과 1,000㎡ 무기둥 그랜드 볼룸을 갖췄어요.",
-  "getThere": "인천–홍콩 캐세이퍼시픽 직항으로 약 4시간이고, 진행 중인 캐세이 ‘리워딩 저니’에 등록해 두면 예약 실적을 보너스 목표에 쌓을 수 있어요.",
-  "bestTime": "11월 하순~1월 초",
-  "source": "Discover Hong Kong",
-  "url": "https://www.discoverhongkong.com/eng/what-s-new/events/hong-kong-winterfest.html",
-  "photo": "https://images.unsplash.com/photo-1620015092538-e33c665fc181",
-  "photoCredit": "Manson · Unsplash",
-  "photoPage": "https://unsplash.com/photos/hong-kong-skyline-across-victoria-harbour-4vf1KEkD7Gc"
  }
 ]
