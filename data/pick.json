@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-29-kualalumpur",
+  "date": "2026-12-29",
+  "dateLabel": "12월 29일",
+  "place": "쿠알라룸푸르, 말레이시아",
+  "headline": "타이푸삼 앞둔 KL, 메르데카 118 꼭대기 호텔로",
+  "why": "2027년 타이푸삼은 1월 22일(금)로 쿠알라룸푸르 공휴일이고, 바투 동굴로 향하는 행렬을 볼 수 있어요. 12~2월은 비교적 덜 습해 도시를 돌아보기 좋은 때예요.",
+  "stay": "파크 하얏트 쿠알라룸푸르: 118층 메르데카 118에 252실로 들어선 새 호텔로, 75층에 로비가 있고 99층엔 30m 인피니티 풀과 스파·하이드로테라피 풀을 갖춘 웰니스 층이 있어요. 위스키·초콜릿 칵테일 라운지 카카오도 볼거리예요.",
+  "getThere": "인천–쿠알라룸푸르 직항으로 약 6시간 45분 걸리고, 대한항공 프레스티지로도 갈 수 있어요.",
+  "bestTime": "1월~2월(타이푸삼 1월 22일)",
+  "source": "The Points Guy",
+  "url": "https://thepointsguy.com/hotel/reviews/park-hyatt-kuala-lumpur/",
+  "photo": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07",
+  "photoCredit": "Esmonde Yong · Unsplash",
+  "photoPage": "https://unsplash.com/photos/petronas-towers-skyline-in-kuala-lumpur--9B08uduMyY"
+ },
+ {
   "id": "2026-12-28-stmoritz",
   "date": "2026-12-28",
   "dateLabel": "12월 28일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1546656495-fc838de15e5c",
   "photoCredit": "Christoph Theisinger · Unsplash",
   "photoPage": "https://unsplash.com/photos/aerial-view-of-city-buildings-9PPYa3LK6II"
- },
- {
-  "id": "2026-11-29-phuket",
-  "date": "2026-11-29",
-  "dateLabel": "11월 29일",
-  "place": "푸껫, 태국",
-  "headline": "건기 시작한 안다만해, 카말라 비치 리조트",
-  "why": "푸껫은 12월부터 3월까지가 건기로 1~2월엔 비 오는 날이 한 달에 3~4일뿐이고 바다 수온도 28도 안팎이에요. 대시보드의 IHG 사이버 세일(12월 3일 예약 마감, 4월 30일 숙박까지)도 이 리조트에 쓸 수 있어요.",
-  "stay": "인터컨티넨탈 푸껫 리조트: 카말라 비치에 바로 붙은 221실 리조트로, 하비타 아키텍츠가 설계한 새하얀 사원 같은 ‘사완 파빌리온’과 야외 수영장 5개, 언덕 쪽 객실동과 해변을 잇는 지하 아트 터널이 볼거리예요.",
-  "getThere": "인천–푸껫은 아시아나 OZ747 등 직항으로 약 6시간 30분 걸리고, 밤 출발 귀국편이라 마지막 날도 리조트에서 하루를 다 쓸 수 있어요.",
-  "bestTime": "12월~3월",
-  "source": "Tatler Asia",
-  "url": "https://www.tatlerasia.com/places/intercontinental-phuket-resort",
-  "photo": "https://images.unsplash.com/photo-1754295560016-450d6a38f2fd",
-  "photoCredit": "Max Bvp · Unsplash",
-  "photoPage": "https://unsplash.com/photos/a-beautiful-beach-meets-a-green-lush-landscape-fShPggUL3LQ"
  }
 ]
