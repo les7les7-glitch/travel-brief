@@ -1,5 +1,21 @@
 [
  {
+  "id": "2026-12-30-hongkong",
+  "date": "2026-12-30",
+  "dateLabel": "12월 30일",
+  "place": "홍콩",
+  "headline": "설 연휴 앞둔 홍콩, 새로 태어난 리젠트로",
+  "why": "홍콩의 1~2월은 선선하고 건조해 하버 산책과 야경을 즐기기 좋고, 2027년 음력 설은 2월 6일(토)이라 6~9일이 공휴일이에요. 리젠트는 IHG 계열이라 1~3월 겨울 프로모션(두 번째 유료 숙박부터 기본 포인트 2배)도 받을 수 있어요.",
+  "stay": "리젠트 홍콩: 침사추이 하버 바로 앞 옛 인터컨티넨탈 홍콩을 전면 개조해 2023년 11월 다시 문을 연 497실(스위트 129실) 호텔로, 홍콩 출신 디자이너 치윙로의 첫 호텔 작품이에요. 하버를 내려다보는 대형 야외 수영장과 온도가 다른 인피니티 풀 3개가 볼거리예요.",
+  "getThere": "인천–홍콩은 캐세이퍼시픽·대한항공 등 직항이 하루 여러 편 있고 약 4시간 걸려요.",
+  "bestTime": "1월~2월(설 연휴 2월 6~9일)",
+  "source": "Regent Hong Kong",
+  "url": "https://hongkong.regenthotels.com/media-item/regent-hotels-resorts-officially-returns-to-hong-kongs-victoria-harbour/",
+  "photo": "https://images.unsplash.com/photo-1620015092538-e33c665fc181",
+  "photoCredit": "Manson · Unsplash",
+  "photoPage": "https://unsplash.com/photos/hong-kong-skyline-across-victoria-harbour-4vf1KEkD7Gc"
+ },
+ {
   "id": "2026-12-29-kualalumpur",
   "date": "2026-12-29",
   "dateLabel": "12월 29일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1607309843659-f4ad95cf3277",
   "photoCredit": "City of Gold Coast · Unsplash",
   "photoPage": "https://unsplash.com/photos/aerial-view-of-city-buildings-near-sea-during-daytime-O3ji6Tv0PtY"
- },
- {
-  "id": "2026-11-30-colombo",
-  "date": "2026-11-30",
-  "dateLabel": "11월 30일",
-  "place": "콜롬보, 스리랑카",
-  "headline": "건기 맞은 콜롬보, 하늘 위 인피니티 풀",
-  "why": "스리랑카 서해안은 10~4월이 건기이고, 콜롬보는 12~2월이 맑고 건조한 겨울 여행 철이에요.",
-  "stay": "ITC 라트나디파: 2024년 4월 골페이스에 문을 연 352실 호텔로, 겐슬러가 설계한 33층 타워와 옆 레지던스를 지상 약 100m에서 잇는 55m 스카이브리지에 50m 인피니티 풀 두 개와 아하사 바가 있어요.",
-  "getThere": "인천–콜롬보는 스리랑카항공 직항이 주 2회 다니고 약 8시간 40분 걸려요.",
-  "bestTime": "12월~2월",
-  "source": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/ITC_Ratnadipa",
-  "photo": "https://images.unsplash.com/photo-1546656495-fc838de15e5c",
-  "photoCredit": "Christoph Theisinger · Unsplash",
-  "photoPage": "https://unsplash.com/photos/aerial-view-of-city-buildings-9PPYa3LK6II"
  }
 ]
