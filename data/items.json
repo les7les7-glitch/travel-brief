@@ -1,5 +1,22 @@
 [
  {
+  "id": "starlux-kaohsiung-lounge-2027-01",
+  "section": "air",
+  "program": "스타럭스항공",
+  "title": "스타럭스, 가오슝에 30석 갤럭틱 라운지 열어요",
+  "summary": "스타럭스가 1월 1일 가오슝–고베·나하 취항에 맞춰 가오슝 공항에 30석 규모 갤럭틱 라운지를 열어요. 타이베이 두 곳과 타이중(21석, 2025년 개장)에 이은 네 번째로, 뷔페와 주문식 식사, 와이파이, 짐 보관함을 갖췄어요.",
+  "tip": "좌석이 적은 소형 라운지라, 가오슝에서 스타럭스를 탈 때 이용할 수 있는 정도로 보면 돼요.",
+  "source": "One Mile at a Time",
+  "url": "https://onemileatatime.com/news/starlux-airlines-lounges-kaohsiung-taichung/",
+  "date": "2026-12-29",
+  "dateLabel": "12월 29일",
+  "due": "2027-01-01",
+  "dueLabel": "1월 1일 개장",
+  "dueKind": "event",
+  "priority": 3,
+  "added": "2027-01-01"
+ },
+ {
   "id": "etihad-a321lr-high-density-first-2027-03",
   "section": "air",
   "program": "에티하드 항공",
@@ -204,23 +221,6 @@
   "added": "2026-12-20"
  },
  {
-  "id": "ihg-buy-eqp-diamond-2026-12",
-  "section": "promo",
-  "program": "IHG 원 리워즈",
-  "title": "IHG, 등급 포인트(EQP) 판매로 다이아몬드까지",
-  "summary": "대상 회원에게 등급 산정 포인트를 최대 12만 점까지 팔고, 이 포인트는 숙박 사용에도 쓸 수 있어요.",
-  "tip": "가격은 계정마다 다르고 한 번만 살 수 있으니, 로그인해서 대상인지와 가격부터 확인해 보세요.",
-  "source": "The MileLion",
-  "url": "https://milelion.com/2026/12/17/ihg-one-rewards-selling-elite-qualifying-points-buy-up-to-diamond/",
-  "date": "2026-12-17",
-  "dateLabel": "12월 17일",
-  "due": "2026-12-31",
-  "dueLabel": "12월 31일 구매 마감",
-  "dueKind": "deadline",
-  "priority": 2,
-  "added": "2026-12-19"
- },
- {
   "id": "oneworld-lounge-ffp-match-2026-12",
   "section": "air",
   "program": "원월드",
@@ -357,40 +357,6 @@
   "added": "2026-12-10"
  },
  {
-  "id": "flying-blue-promo-rewards-2026-12",
-  "section": "promo",
-  "program": "에어프랑스-KLM 플라잉 블루",
-  "title": "플라잉 블루 12월 프로모 리워드, 서울–유럽 비즈 25% 할인",
-  "summary": "12월 31일까지 예약하고 2027년 5월 31일까지 여행하는 보상 항공권을 25% 깎아줘요. KLM 서울–유럽 비즈니스는 편도 85,000에서 63,750마일이지만 유료 플라잉 블루 엑스트라 구독자 전용이고, 싱가포르–유럽 비즈니스는 누구나 63,750마일이에요.",
-  "tip": "엑스트라 구독이 없으면 서울 노선은 못 쓰니, 유럽 일정이 있다면 싱가포르 출발 비즈니스를 따져 보세요.",
-  "source": "SuiteSmile",
-  "url": "https://suitesmile.com/blog/2026/12/01/flying-blue-promo-rewards-dec-2026/",
-  "date": "2026-12-01",
-  "dateLabel": "12월 1일",
-  "due": "2026-12-31",
-  "dueLabel": "12월 31일 발권 마감",
-  "dueKind": "deadline",
-  "priority": 2,
-  "added": "2026-12-02"
- },
- {
-  "id": "hilton-more-points-to-play-2026-q4",
-  "section": "promo",
-  "program": "힐튼 아너스",
-  "title": "힐튼 ‘모어 포인츠 투 플레이’, 럭셔리 숙박당 3,000P",
-  "summary": "10월 15일~12월 31일 숙박에 등록하면 럭셔리·라이프스타일·리조트 호텔은 숙박마다 3,000포인트, 그 밖의 브랜드는 1,000포인트를 더 줘요. 상한은 없고 등록 전 숙박은 소급되지 않아요.",
-  "tip": "월도프 아스토리아 등 연말 힐튼 숙박이 있으면 체크인 전에 꼭 등록해 두세요.",
-  "source": "Prince of Travel",
-  "url": "https://princeoftravel.com/deals/hilton-honors-promotion/",
-  "date": "2026-09-18",
-  "dateLabel": "9월 18일",
-  "due": "2026-12-31",
-  "dueLabel": "12월 31일 숙박 마감",
-  "dueKind": "deadline",
-  "priority": 2,
-  "added": "2026-11-04"
- },
- {
   "id": "ihg-winter-double-points-2027-q1",
   "section": "promo",
   "program": "IHG 원 리워즈",
@@ -419,9 +385,9 @@
   "date": "2026-12-03",
   "dateLabel": "12월 3일",
   "due": "2027-01-01",
-  "dueLabel": "1월 1일 마감",
+  "dueLabel": "1월 1일 오후 1시 59분 마감",
   "dueKind": "deadline",
-  "priority": 2,
+  "priority": 1,
   "added": "2026-12-03"
  },
  {
@@ -712,23 +678,6 @@
   "dueKind": "",
   "priority": 2,
   "added": "2026-12-12"
- },
- {
-  "id": "sq-spontaneous-escapes-2027-01",
-  "section": "promo",
-  "program": "싱가포르 크리스플라이어",
-  "title": "크리스플라이어 1월 탑승 보상 항공권 30% 할인",
-  "summary": "2027년 1월 1~31일 탑승하는 130개 노선의 이코노미·프리미엄 이코노미·비즈니스 보상 항공권을 30% 깎아줘요. 서울은 싱가포르발 이코노미만 해당(편도 25,500→17,850마일)하고, 12월 31일까지 싱가포르항공 웹·앱에서 발권해야 해요.",
-  "tip": "변경·취소가 안 되고 1월 1~4일은 블랙아웃이 많으니 일정이 확실할 때만 쓰세요.",
-  "source": "The MileLion",
-  "url": "https://milelion.com/2026/12/15/singapore-airlines-krisflyer-spontaneous-escapes-for-january-2027-announced/",
-  "date": "2026-12-15",
-  "dateLabel": "12월 15일",
-  "due": "2026-12-31",
-  "dueLabel": "12월 31일 발권 마감",
-  "dueKind": "deadline",
-  "priority": 2,
-  "added": "2026-12-16"
  },
  {
   "id": "china-airlines-787-business-seoul-2026",

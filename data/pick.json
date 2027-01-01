@@ -1,5 +1,21 @@
 [
  {
+  "id": "2027-01-01-melbourne",
+  "date": "2027-01-01",
+  "dateLabel": "1월 1일",
+  "place": "멜버른, 호주",
+  "headline": "호주오픈 열리는 한여름 멜버른, 80층 리츠칼튼으로",
+  "why": "2027 호주오픈이 1월 11~31일 멜버른 파크에서 열리고, 11~16일 오프닝 위크는 성인 10호주달러로 연습 경기와 예선을 볼 수 있어요. 결승 주말은 1월 30~31일이고, 서울이 가장 추울 때 남반구 한여름을 즐길 수 있어요.",
+  "stay": "리츠칼튼 멜버른: 2023년 문을 연 80층 타워 꼭대기에 들어선 257실 호텔로, 80층 스카이 로비에서 체크인하고 같은 층 레스토랑 아트리아와 바 카메오에서 도시를 내려다봐요.",
+  "getThere": "대한항공이 2027년 3월 14일까지 인천–멜버른 직항 계절편을 787-9로 주 3회 띄우고, 약 10시간 30분 걸려요.",
+  "bestTime": "1월(호주오픈 1월 11~31일)",
+  "source": "Melbourne Park",
+  "url": "https://www.melbournepark.com.au/event/australian-open-2027/",
+  "photo": "https://images.unsplash.com/photo-1516783213219-b88f460e30a4",
+  "photoCredit": "Nate Watson · Unsplash",
+  "photoPage": "https://unsplash.com/photos/NOxhXpk43hQ"
+ },
+ {
   "id": "2026-12-31-oahu",
   "date": "2026-12-31",
   "dateLabel": "12월 31일",
@@ -462,21 +478,5 @@
   "photo": "https://images.unsplash.com/photo-1525625293386-3f8f99389edd",
   "photoCredit": "Hu Chen · Unsplash",
   "photoPage": "https://unsplash.com/photos/marina-bay-sands-singapore-__cBlRzLSTg"
- },
- {
-  "id": "2026-12-02-fukuoka",
-  "date": "2026-12-02",
-  "dateLabel": "12월 2일",
-  "place": "후쿠오카, 일본",
-  "headline": "크리스마스 마켓 한창인 후쿠오카 리츠칼튼",
-  "why": "하카타역 광장과 덴진 등 시내 곳곳의 크리스마스 어드벤트 마켓이 12월 25일까지 열리고, 호텔이 있는 다이묘 가든시티 광장에도 마켓이 서요. 1시간 반이면 닿는 짧은 연말 여행지로 좋아요.",
-  "stay": "더 리츠칼튼 후쿠오카: 2023년 6월 다이묘 가든시티 25층 타워에 문을 연 167실 호텔로, 객실은 최소 50㎡이고 24층에 수영장·스파·클럽 라운지와 하카타만 야경이 보이는 바가 있어요.",
-  "getThere": "대한항공·아시아나 등 인천–후쿠오카 직항이 약 1시간 25분 걸리고, 공항에서 덴진까지 지하철로 금방이에요.",
-  "bestTime": "12월 초~12월 25일",
-  "source": "Crossroad Fukuoka",
-  "url": "https://www.crossroadfukuoka.jp/en/articles/advent",
-  "photo": "https://images.unsplash.com/photo-1675149047607-287185e888f3",
-  "photoCredit": "Taewoo Kim · Unsplash",
-  "photoPage": "https://unsplash.com/ko/%EC%82%AC%EC%A7%84/%EB%86%92%EC%9D%80-%EA%B4%80%EC%A0%90%EC%97%90%EC%84%9C-%EB%B3%B8-%EB%B0%A4%EC%9D%98-%EB%8F%84%EC%8B%9C-%EC%A0%84%EB%A7%9D-klGmlD8Hflw"
  }
 ]
